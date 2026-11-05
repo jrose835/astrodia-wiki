@@ -1,0 +1,51 @@
+![[Pasted image 20261104224454.png]]
+
+**Ostrel** *(spelling from the map token; heard at the table as "Austral," "Ostra," and similar)* leads the band of hooded magic users who **burned [[Wickthorn]]** to find the angel **[[Valkyria]]**, then chained her in the flooded chamber beneath her shrine. By the villagers' account, his people claim to be ***"servants of somebody... some star."*** Who that is remains unknown.
+
+## At Wickthorn
+
+From the villager who asked [[The Fallen]] for help:
+
+- **About ten** of them, **mostly hooded**, features hard to make out. **Definitely magic users** with *"strange magic."*
+- They **raided the town and burned it** until the villagers gave up Valkyria's location, and kept burning on the way out.
+- **A creature** hovered around the man the villager took to be their leader: *"tiny, but it seemed powerful... more so like a little devil, almost. A horrid little creature."* It was **an imp**, and it **joined in the destruction.** *(Drolta asked whether it was a tiny silver dragon. It wasn't.)*
+
+## His People
+
+- **A Cultist Fanatic** kept watch over the shrine above. It used **Command** (***"Flee"***, on [[Úlfr Kveld|Úlfr]]), a **demonic-looking Spiritual Weapon**, and a necrotic blade. Before it died, it was trying to open **a seamless hidden door in the shrine's back wall.** [[Drolta Amara Tzuentes|Drolta]] killed it.
+- **Cultists** with **ritual sickles** (slashing plus a little necrotic). Two were killed at the shrine and three more in the chamber below. At least one was still standing when the session ended.
+- **The imp** dropped Drolta with a poisoned sting. **Úlfr killed it.**
+
+## Under the Shrine (Session 15)
+
+He took a **critical Fire Bolt** from [[Asha Nyvani Korré|Asha]] and a **Mind Spike** from [[Leif Kalanchoe|Leif]], then ran to Valkyria and put **a knife to her throat**:
+
+> *"Now, let's settle down. We don't want a dead angel on our hands, now, do we?"*
+> *"I thought you wanted her."*
+> ***"Oh, I do. I need her alive for what I'm planning."***
+> *"Then you're bluffing."*
+> *"Maybe. But I'll find another."*
+
+He offered a deal: give him a minute to *"complete and get what I need from this angel,"* and everyone goes home happy. He produced **something small from his pocket**: ***"All you have to do is sing for us."*** When she refused, he threatened to kill the party, then the town, *"and then we'll come back and finish you off."*
+
+He cast **Healing Word** on himself, attacked Úlfr with the dagger and missed, and watched his last allies fall. Then:
+
+> *"None of this is worth this."* *(as heard)*
+
+He drew the knife across to **kill the angel**, and **the small fire in front of him burst into flame**, shot toward the sky, and **a figure appeared in it**: a man nobody in the party recognizes. That's where the session ended.
+
+## Open Questions
+
+- **Who is "some star"?** *(Not established. The table reacted with "Guess who's back in town," as if they recognized it. Candidates the vault already holds: the **Morning Star** of the [[Darklords]], whose host is devil-like, and the star-readers and [[Professor Astellar|star tablet]] of [[Asha Nyvani Korré|Asha]]'s past.)*
+- **What does he want with an angel's song**, and what is the object in his pocket?
+- **What is behind the hidden door** his fanatic was trying to open?
+
+## Related
+
+- [[Valkyria]] — his captive
+- [[Wickthorn]] — the village he burned
+- [[Session 15 Recap — Gone Fishing]]
+
+## First Appeared
+
+**Session 15** (November 4, 2026). Described by a [[Wickthorn]] villager, then met in the chamber beneath [[Valkyria]]'s shrine at the end of the session.

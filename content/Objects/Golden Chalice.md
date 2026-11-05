@@ -220,9 +220,22 @@ Carried from [[Pentamarone]] to the [[Temple of Nephthys]] by the [[WitchCrafter
 
 Not used. **[[Tobin]]'s Oracle report** came back: ***"Oracle's power being used to control constructs. Experimental artificial intelligence."*** *(as heard)* That fits the Session 11 theory that the **repo man** coming for the chalice is an Oracle-directed construct. See [[Hall of Oracles]].
 
+### Session 15 — Rain
+
+**First use since the party swore it off**, and an emergency by any measure: **[[Wickthorn]] was burning**, with five buildings still alight. See [[Session 15 Recap — Gone Fishing]].
+
+- **[[Leif Kalanchoe|Leif]] was carrying it.** With no canteen or water to hand, he poured in **lamp oil** and drank.
+- He pictured **a storm cloud over the village.** The vapor in the air **solidified and twisted into a cloud**, and **it rained.**
+- His **Concentration** check was to **keep the oil down.** He did.
+- **The rain worked.** It slowly put out the fires on the outside of the buildings, and [[Asha Nyvani Korré|Asha]] steered it with Warding Wind.
+
+**What's new:** the chalice has made **weather**, and unlike the hollow living copies of Session 10, **the conjured rain did real work.** It also confirmed **the liquid doesn't have to be water.**
+
+Afterward a villager called the cloud *"a miracle,"* and one of the party said the idea came ***"like divine intervention."*** *(Given [[#V. The Cost|the cost]], worth watching.)*
+
 ### Untested
 
 - **Pouring something in and pouring it out**, without drinking.
 - **Enchanting the duplicate** as a decoy.
 
-**Repossession clock: about 8 or 9 days** as of Session 14 — though the Academy **cannot scry whoever is carrying it.**
+**Repossession clock:** Tommy last put it at **8 or 9 days** (Session 14). About **three days** have passed since, so roughly **5 or 6 days** remain (estimated, unconfirmed). The Academy **cannot scry whoever is carrying it.**

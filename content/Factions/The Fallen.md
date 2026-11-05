@@ -65,6 +65,16 @@ See [[Session 13 Recap — Homecoming]] and [[Session 14 Recap — Invitation On
 - **Next destination: the [[White Forest]]**, about **three days on foot**, with no horses. It will play like a **mega-dungeon**.
 - **The repossession clock is about 8 or 9 days.** [[Tobin]] reports that the **Oracle is controlling constructs**, which fits the theory that the repo man is one.
 
+### As of Session 15 (November 4, 2026)
+
+See [[Session 15 Recap — Gone Fishing]].
+
+- **On the road west**, cross-country toward the [[White Forest]]. The Academy's **watchtowers** line its edge, and Asha will need a disguise.
+- **[[Hillford]]**: a night, a day off, a **Chain Shirt +1** for Úlfr (AC 15), and a **portal to the [[Expanse]]** in the fishing pond. Leif met a fish-person from Atlantis, of the **[[Oceanic Alliance]]**, which has had *"something very important stolen."*
+- **[[Wickthorn]]** was burning when they arrived. They put it out, partly with **chalice-conjured rain** (the first [[Golden Chalice]] use since they swore it off), and were asked to save the village's protector, **[[Valkyria]]**, an angel of the Solemn.
+- **Split up.** [[Aren Greycloak|Aren]] and [[Harlan “Red” Reed|Red]] stayed in Wickthorn with the wounded. [[Howl]] is in the shrine above. The other four are in the flooded chamber under the shrine, where **[[Ostrel]]** has a knife to the angel's throat and **a man has just appeared in the fire.**
+- **Level 5** takes effect next session. **The repossession clock** is roughly **5 or 6 days** (estimated).
+
 
 ## First Appeared
 

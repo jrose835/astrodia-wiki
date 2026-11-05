@@ -124,7 +124,7 @@ Simone demonstrated her great discovery using **enchanted sand poured onto a map
 
 1. **White — Arcane magic.** Spread uniformly everywhere, yet oddly **does NOT spike at the Academy** despite the Snarl and Biblioplex.
 ![[Pasted image 20260531224110.png]]
-2. **Red — Higher-being magic.** Concentrated where expected (Southern Kingdoms, Oceanic Alliance, Fire King Islands, War Rock Mountains) — but **still nothing at the Academy**, which is strange given the Academy was founded by dragons/giants.
+2. **Red — Higher-being magic.** Concentrated where expected (Southern Kingdoms, [[Oceanic Alliance]], Fire King Islands, War Rock Mountains) — but **still nothing at the Academy**, which is strange given the Academy was founded by dragons/giants.
 3. **Yellow — Divine magic** (of the Solemn Pantheon). A **huge spike in the White Forest**, plus a **tiny new speck at the Academy that only appeared recently** — which the party realized is **the [[Golden Chalice]] they brought back two days ago**.
 4. **Green — A fourth, undisclosed magic.** Newer than arcane, it traces a **line matching the path of the [[Great Cataclysm]]** (NW Endymion → SE through the Purodetapo Forest → Prana Mountains). This unknown magic **currently powers every major civilization in Astrodia** — and **no one is talking about it.**
 ![[Pasted image 20260531224531.png]]

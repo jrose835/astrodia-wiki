@@ -120,6 +120,23 @@ See [[Session 14 Recap — Invitation Only (Shillelagh her down)]].
 
 **He was the one the priestesses told.** Leif saw [[Ysmene]] crying over Asha's reading of the journal and asked what was wrong. She and [[Nephthara]] explained that the girl in it was a mason's daughter, close to Drolta, who **died in the attack** and had **invited Nectaria in.**
 
+### Session 15
+**Leif went fishing and caught Atlantis.** See [[Session 15 Recap — Gone Fishing]].
+
+**The pond.** On the party's day off in **[[Hillford]]** he hooked something big. The line spun off the reel and **wrapped around him**, and he had a dagger he could have cut it with. *("Canonically, would Leif think about cutting the rope? Probably no. He would probably go, 'Whoa,' and get yanked.")* **He got yanked**, far deeper than the pond could be. [[Úlfr Kveld|Úlfr]] dove after him (*"Let go of the freaking rod, you idiot"*). Leif's darkvision found **a roughly humanoid figure** pulling him down. He reeled himself in until it turned around, then reached it by **Awakened Mind**:
+
+> *"Excuse me. Were you fishing for me?"*
+> *"No. I was not trying to catch you. Why are you not letting go?"*
+> ***"Because your hook is currently caught on my cheek."***
+
+He spent his **Heroic Inspiration** to talk it close, then **took the hook out.** Úlfr hauled him up, out of air. Through the lingering link, the creature said it was **returning to Atlantis**: the pond is a **portal to the [[Expanse]]** that the **[[Oceanic Alliance]]** uses to get inland. *"He didn't seem to want to eat me. He was more scared of me than I was of him."*
+
+**The chalice, again.** At burning **[[Wickthorn]]** the town hall was too big for any spell he had, and an Ice Knife would have destroyed the documents. Leif had the **[[Golden Chalice]]**. With no canteen, he poured in **lamp oil**, drank it, and pictured **a storm cloud over the village.** It formed and **it rained.** His Concentration check was to keep the oil down, and he did. It's the first time the chalice has made **weather**, and the first use since the party swore it off except for emergencies.
+
+**At the shrine** he sent **[[Howl]]** to scout (*"Damned owl." "Just leave it be, it's just an owl"*). His **Lightning Lure** was saved against, but his **Ice Knife** crit **took a cultist's head off** (and nicked Drolta). His **ring of twigs** drained a second cultist dead and healed Drolta. He also gave Howl's **Help** to whoever needed it.
+
+**Under the shrine** he put a **Mind Spike** into [[Ostrel]] and asked [[Valkyria]] whether she could help if freed: *"I can aid you. But it is forbidden for me to harm a mortal creature."* With Drolta down, he **poured a healing potion down her throat** as a bonus action, then missed again with Eldritch Blast. *"I cannot hit tonight. ...Okay, at least I saved Drolta's life."*
+
 ## Leif's Patron — The Whispering One
 
 As of Session 7, Leif's patron is known within [[The Fallen]] by the name **[[The Whispering One]]**, coined by [[Úlfr Kveld|Úlfr]]. *(Revealed in Session 12: its true name is ***Sorath*** — spelling as heard, unconfirmed.)* What is established:

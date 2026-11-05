@@ -141,3 +141,14 @@ The report was blunt with her, too: *the copy is not your mother, has no connect
 **She said it to Drolta's face.** In the morning, when Drolta apologized for what she'd kept from them: *"It's very clear that, if not one hundred percent, you are one of them."* Then she walked Drolta through the journal, and Drolta realized the girl was the child she had loved.
 
 **The White Forest.** Genni's **power stone** now holds **Teleport**, and Tommy ruled that because **Asha has been to the forest**, it could carry the party to its edge, though not to any precise point inside. The forest will play like **a mega-dungeon about half the size of the continent.** Her mother is still in there.
+
+### Session 15
+**Asha read the watchtowers, the pond, and the wind.** See [[Session 15 Recap — Gone Fishing]].
+
+**The Academy is watching the forest.** Her History check on the castles marked along the [[White Forest]]'s edge: they're **guard towers**, believed to be **run by [[The Academy of Arcane Arts|the Academy]]**, set **50 to 100 miles apart** to watch the forest. They keep people **out**, and maybe keep people **in**: *"They're doing both."* Exiled from the Academy, **she plans to disguise herself** before getting near them.
+
+**The pond.** While Leif was dragged under at **[[Hillford]]**, she cast **Detect Magic** and the whole pond lit up: **conjuration magic ingrained in the pond**, with no caster and no harm to them. It turned out to be a portal to the [[Expanse]]. She also **caught the actual fish.**
+
+**Storm.** At burning **[[Wickthorn]]** she put out the smaller fires with **Warding Wind**, then used it to **steer Leif's chalice rain** onto the worst of them, like Storm from the X-Men.
+
+**At the shrine** she finally rolled her **Portent** dice (**20** and **8**) and gave the cult leader **the 8** on his Insight against Drolta's bluff, which scrambled his senses. She missed with **Shocking Grasp**, set a cultist on fire with **Fire Bolt**, and later **crit [[Ostrel]] with a Fire Bolt.** With Tommy nudging her toward spells she never uses, she cast **Shatter** and blew one cultist into the wall, dead. Then she drank **a healing potion**, which is the only reason the next sickle hit didn't drop her. She passed up her **Heroic Inspiration** twice.

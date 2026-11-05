@@ -30,6 +30,7 @@ It is the first answer the party has had to the problem [[Leif Kalanchoe|Leif]] 
 
 - **Session 13:** [[Úlfr Kveld|Úlfr]] used the **Clear-Sight Lens** to find the hidden **vault door** at the [[Temple of Nephthys]], after his own Investigation check failed.
 - **Session 14:** the **power stone** now holds **Teleport**, which Tommy let the party have the WitchCrafters load **retroactively.** It can reach the [[White Forest]]'s edge (Asha has been there) but **won't place them accurately inside.** The table leaned toward saving it as an escape.
+- **Session 15:** [[Úlfr Kveld|Úlfr]] used the **Clear-Sight Lens** again, at [[Valkyria]]'s shrine outside [[Wickthorn]], after Investigation failed all round. It showed **a perfectly seamless door** in the back wall. **The door is locked**, and nobody has thieves' tools. See [[Session 15 Recap — Gone Fishing]].
 
 ## Related
 

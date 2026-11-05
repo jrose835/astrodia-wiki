@@ -83,3 +83,13 @@ The forest is no longer only a mystery to investigate. It is a **rescue**, and s
 - **Satyr lore.** The [[S.A.T.O.]] White Forest question finally came back (from "Matillius," most likely [[Quintilius]]): ***"Witch coven lived in forest. Ward stones protected their path."*** *(as heard)* That's a **fourth source** for the coven, and the first mention of **ward stones**.
 
 See [[Session 14 Recap — Invitation Only (Shillelagh her down)]].
+
+## Session 15 — Along the Edge (November 4, 2026)
+
+The party left the main road and went cross-country, roughly **parallel to the forest**, toward its edge.
+
+- **The Academy's watchtowers.** Small castles mark the forest's edge on Tommy's map. [[Asha Nyvani Korré|Asha]]'s History: they are **guard towers**, believed to be **run by [[The Academy of Arcane Arts|the Academy]]**, that watch the forest, **50 to 100 miles apart** rather than a wall. They keep people **out**, and maybe keep something **in**: ***"They're doing both."*** Asha plans a **disguise** before going near them.
+- **[[Hillford]]'s account.** The bartender fled the curse as a boy and came back after it receded. Before the roots and thorns came, **animals behaved strangely** and there was **an ominous feeling**, much like [[Freedale]]'s omens. ***"No one goes to the forest and comes back."***
+- **A village the curse spared.** A Hillford drinker said **[[Wickthorn]]** was **one of the only villages on this half of [[Artmegía]] that the curse didn't touch.** Wickthorn turns out to be **protected by an angel of the Solemn**, **[[Valkyria]]**. *(The table didn't connect the two, but she's the obvious explanation.)* At session's end she is in the hands of [[Ostrel]]'s cult.
+
+See [[Session 15 Recap — Gone Fishing]].

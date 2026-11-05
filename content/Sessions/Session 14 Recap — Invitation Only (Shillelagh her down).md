@@ -546,6 +546,6 @@ It was the campaign's **spooky Halloween session**, and the last session before 
 
 The temple survived, and **Nectaria didn't get in.** The party has **Teleport stored in a stone**, a **three-day walk** ahead, a party member who **can be used against them**, and **eight or nine days** on the repo clock. Next stop is **the [[White Forest]].**
 
-**Next session: Wednesday, November 4, 2026** *(assuming the usual two-week cadence; confirm with Tommy)*.
+**Next session: Wednesday, November 4, 2026.** See [[Session 15 Recap — Gone Fishing]].
 
 ---

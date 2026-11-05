@@ -15,6 +15,10 @@ The temple's basement mural shows **the Solemn and his host** casting down the M
 
 The priest identified the **Church of [[Dogmatika]]** as claiming a new deity **separate from the Solemn** and **rejecting the Solemn Pantheon** outright. See [[God of Dogmatika]].
 
+## Session 15 — An Angel on Earth (November 4, 2026)
+
+The village of **[[Wickthorn]]** is **protected by an angel of the Solemn**, **[[Valkyria]]**, who keeps a small shrine outside town. By her own account, **it is forbidden for her to harm a mortal creature**, though she can **aid** those who fight for her. A cult led by **[[Ostrel]]**, *"servants of... some star,"* chained her beneath her shrine and wanted her **alive, and singing.** See [[Session 15 Recap — Gone Fishing]].
+
 ## Related
 
 - [[Agents]] — the lesser gods

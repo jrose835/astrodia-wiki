@@ -11,7 +11,7 @@ Simone supplies the magical theory and the evidence behind the group's mission. 
 Simone authored the group's great discovery: an **enchanted-sand map of [[Astrodia]]** that visualizes the [[Types of Magic|types of magic]] flowing across the world. Pouring colored sand onto the map revealed four currents:
 
 - **White — arcane** magic, spread uniformly everywhere, yet oddly **does not spike at the Academy** despite the Snarl and the [[Biblioplex]].
-- **Red — higher-being** magic, concentrated where expected (Southern Kingdoms, Oceanic Alliance, Fire King Islands, [[War Rock Mountains]]) — but again **nothing at the Academy**, strange for a school reputedly founded by [[Dragons]] and giants.
+- **Red — higher-being** magic, concentrated where expected (Southern Kingdoms, [[Oceanic Alliance]], Fire King Islands, [[War Rock Mountains]]) — but again **nothing at the Academy**, strange for a school reputedly founded by [[Dragons]] and giants.
 - **Yellow — divine** magic of the Solemn Pantheon, with a **huge spike in the [[White Forest]]** and a tiny new speck at the Academy that the party recognized as the **[[Golden Chalice]]** they'd brought back.
 - **Green — the [[The Fourth Magic|fourth magic]]**, newer than arcane, tracing a line that matches the path of the [[Great Cataclysm]] and **secretly powering every major civilization** — and no one is talking about it.
 

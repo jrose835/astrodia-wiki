@@ -167,3 +167,8 @@ At session's end, undead were coming out of the woods. *"Y'all wanted undead."* 
 **She ended it.** At midnight, with [[Petra]] possessed and about to invite Nectaria in, Aren cast **Hold Person** and froze her mid-word. Her pendant had already confirmed **Drolta was the only undead** among them. The other priestesses weren't locked away.
 
 *(Tommy, asked what would have happened if Kat came back to a dead character: "Aren becomes a vampire or some kind of undead." Kat still has a lot to catch up on, including her **bell** from Session 13.)*
+
+### Session 15
+*(Kat was out. Aren traveled with the party in the background.)* See [[Session 15 Recap — Gone Fishing]].
+
+When the party reached burning **[[Wickthorn]]**, Aren and [[Harlan “Red” Reed|Red]] took over **triage** in the town's central courtyard, since they're the party's healers. When the villagers asked the party to rescue their angel, **[[Valkyria]]**, from the cult that took her, **the two of them stayed behind** with the wounded. At session's end she's still in Wickthorn. Meanwhile, below the angel's shrine, Drolta went down to a poisoned sting with no cleric in reach.

@@ -159,3 +159,12 @@ See [[Session 14 Recap — Invitation Only (Shillelagh her down)]].
 **He caught Petra.** When [[Petra]] walked to the door in a trance, he **grabbed her** in a contested Athletics check (**23**, with advantage and Guidance) and got a **hand over her mouth** before she could issue the invitation. *"You're going in time out."* Once [[Aren Greycloak|Aren]] paralyzed her, he went **lion** and helped knock her out.
 
 **He made her a staff bro.** In the morning he gave Petra **his spare quarterstaff**: *"Whenever you find yourself losing control of yourself again, you just need something to remember yourself by. You can always just be a staff bro with us."* *"I'll be happy to be a staff bro."* *"Sorry for what I had to do." "No. You did the right thing."*
+
+### Session 15
+*(Roy was out. Red traveled with the party in the background.)* See [[Session 15 Recap — Gone Fishing]].
+
+At burning **[[Wickthorn]]**, Red and [[Aren Greycloak|Aren]] ran **triage** for the injured in the central courtyard. When the villagers asked the party to rescue their angel, **[[Valkyria]]**, Red kept the healers back:
+
+> *"There's a lot of people injured here. I think it's best me and Aren stay here."*
+
+*("That guy's too nice. He can't stop himself from helping.")* At session's end he is still in Wickthorn. *(Also at the table, about the two of them: "I guess those lovebirds..." "That's not canon." "Not yet.")*

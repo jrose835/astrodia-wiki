@@ -8,7 +8,7 @@ A reference summary of the four kinds of magic in [[Astrodia]], as revealed by *
 - May **not be native to Astrodia** — see [[Severance]]. There are no records of mortal wizards casting spells before the Severance.
 
 ### 2. Higher-being — Red
-- Concentrated in the **expected hotspots**: the Southern Kingdoms, the Oceanic Alliance, the [[Fire King Island]], and the [[War Rock Mountains]].
+- Concentrated in the **expected hotspots**: the Southern Kingdoms, the [[Oceanic Alliance]], the [[Fire King Island]], and the [[War Rock Mountains]].
 - Notably, **still nothing at the Academy** — strange, given the Academy was founded by dragons and giants ([[Dragons]], [[Primordial Beings]]).
 
 ### 3. Divine — Yellow

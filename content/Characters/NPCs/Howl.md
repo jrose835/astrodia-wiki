@@ -47,6 +47,8 @@ Howl spent the fight circling **[[Lady Nectaria]]** and the vampire spawn, using
 
 Leif **re-summoned her during the short rest**, and brought her into the vault with everyone else so she couldn't be **bewitched into opening the door.** She sat beside [[Harlan “Red” Reed|Red]]'s raven Bama. See [[Session 14 Recap — Invitation Only (Shillelagh her down)]].
 
+**Session 15: the scout.** Outside [[Valkyria]]'s shrine, Leif sent her in at dusk. She perched in the rafters through *"Damned owl. Get out of here"* until the leader said *"Just leave it be. It's just an owl."* She reported the room: a ritual table, a bed, **a hole into a flooded waterway**, two cultists by the door, one in charge at the back, and more below. In the fight she gave the party **Help** against the cultists. When the party went down the hole, the tunnel had **headroom for a swimmer but not for an owl**, so **she was left in the shrine above.** See [[Session 15 Recap — Gone Fishing]].
+
 ## The Open Question
 
 Three separate threads now point at this owl:

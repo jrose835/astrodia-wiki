@@ -190,3 +190,16 @@ Ysmene gave her a quiet hug. *(The girl's name was heard as "Santa"; unconfirmed
 **She blessed her successor** (*"I think you're ready... You'll be you"*) and promised to come back sooner this time. *"Thank you all so much for being willing to come here and support me and my family."* *"We are family, too."* *"Oh, little one."*
 
 **Going forward**, the party will **keep an eye on her** and have **Hold Person** ready, because Nectaria can come back and take her.
+
+### Session 15
+**Goat-rabbits, two rescues, a priestess act, and a sting that dropped her.** See [[Session 15 Recap — Gone Fishing]].
+
+![[Pasted image 20261104200722.png]]
+
+**She'd been through a lot.** In the **[[Hillford]]** tavern she put away about **five meads.** On the day off she went hunting (*"I need to kill something"*), found a pasture of **goat-rabbits**, and **drank one dry**, taking the boost fresh blood gives her. *("I forgot you were a vampire." "Now everyone knows.")* She brought the rest back for a town feast. When the bartender noticed they'd been ***"exsanguinated,"*** she told him it was **halal**, and he bought it.
+
+**At burning [[Wickthorn]]** she took the farthest building. Her **sensitive ears** caught muffled screams, and she **dodged the backdraft** as she opened the door. Inside she found **a man pinned under a rafter** and **another unconscious and silent.** She levered the beam off the first, who army-crawled out on a broken leg, and carried the second out over her shoulders. Then she healed him with **Healing Light.** She also asked whether the cult's creature was a tiny silver dragon. It was **an imp.**
+
+**The traveling priestess.** At [[Valkyria]]'s shrine she knocked and played lost: *"I saw your temple, and I thought I'd stop by."* *"No holy site anymore."* *"Oh. Well, I can relate."* Then came the **plague of rabbit-goats**. She spent **her last Luck point** on the Deception, and the party's tricks on the leader's Insight got them outside. She opened the fight with **Inflict Wounds**, rotting a cultist's flesh: ***"This is exactly the plague I was talking about."*** She took the fanatic's blows down to about **1 hit point**, then **killed the Cultist Fanatic** with her claws while he was distracted by Úlfr landing on the table.
+
+**First through the water.** Her Investigation found the **dive-under bend** in the flooded tunnels, and she went first, alone, into a chamber with a cult, an imp, and **[[Valkyria]] in red chains.** She threw a dagger at [[Ostrel]], **clawed a cultist's throat out**, and was asked by the angel whether Wickthorn was safe. *"We saved them. We did our best."* Then **the imp's poison sting dropped her.** *("I hope you realize, Tommy, that you did leave our healer back in town.")* She passed one death save before [[Leif Kalanchoe|Leif]] poured a potion down her throat.
