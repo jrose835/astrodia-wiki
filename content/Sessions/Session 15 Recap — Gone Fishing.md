@@ -278,7 +278,7 @@ He pulled them around a corner:
 
 > ***"They had strange magic. They claimed they were servants of somebody... some star."***
 
-*(The table: "Guess who's back in town." Whether this is a group the party has met before wasn't confirmed.)*
+*(The table: "Guess who's back in town." Whether this is a group the party has met before wasn't confirmed.)* *(Later revealed in Session 16: they are the **[[Penitents of the Morning Star]]**.)*
 
 - The **shrine** is **half an hour east**: follow this road, then take the path.
 - Her name is **[[Valkyria]]** *(spelling from the map token)*.
@@ -462,6 +462,8 @@ As he did, **the small fire in front of him burst into flame** and shot up towar
 > *"Do we know this man?"*
 > *"I don't believe so."*
 
+*(Later revealed in Session 16 to be the Dark Lord **[[Asmodeus]]**, Ostrel's master, projecting through the fire. See [[Session 16 Recap — We Are the Key]].)*
+
 **End of session.**
 
 ---
@@ -483,9 +485,9 @@ As he did, **the small fire in front of him burst into flame** and shot up towar
 ## Open Threads
 
 1. **Valkyria, an angel of the Solemn**, protects Wickthorn. She is chained in the chamber under her shrine with **Ostrel's knife at her throat.** It is **forbidden for her to harm a mortal creature**, but she can **aid.**
-2. **The figure in the flames.** As Ostrel moved to kill her, the fire in front of him **erupted** and **a man appeared in it.** The party doesn't recognize him.
-3. **Ostrel and "the servants of some star."** About ten **hooded magic users** with an **imp** burned Wickthorn to find her. Ostrel needs her **alive** and wants her to **sing**. He has **a small object** for it, and *"I'll find another"* if he has to. Who they serve is unknown. *(Not established: the table's "Guess who's back" suggests a group they think they know. The [[Darklords|Morning Star]] and his devil-ish host are one candidate, and Asha's star-readers and [[Professor Astellar|the star tablet]] are another.)*
-4. **Wickthorn was spared by the curse.** The Hillford stranger said it was one of the few villages on this half of Artmegía that the [[White Forest]] curse didn't touch. *(Not said at the table: the angel is the obvious reason.)* The villager: *"If we lose Valkyria, who knows what happens to this town?"*
+2. **The figure in the flames.** As Ostrel moved to kill her, the fire in front of him **erupted** and **a man appeared in it.** The party doesn't recognize him. *(Session 16: the Dark Lord [[Asmodeus]].)*
+3. **Ostrel and "the servants of some star."** About ten **hooded magic users** with an **imp** burned Wickthorn to find her. Ostrel needs her **alive** and wants her to **sing**. He has **a small object** for it, and *"I'll find another"* if he has to. Who they serve is unknown. *(Session 16: the **Morning Star**. They are the [[Penitents of the Morning Star]].)* *(Not established at the time: the table's "Guess who's back" suggests a group they think they know. The [[Darklords|Morning Star]] and his devil-ish host are one candidate, and Asha's star-readers and [[Professor Astellar|the star tablet]] are another.)*
+4. **Wickthorn was spared by the curse.** The Hillford stranger said it was one of the few villages on this half of Artmegía that the [[White Forest]] curse didn't touch. *(Not said at the table: the angel is the obvious reason.)* *(Confirmed in Session 16: Valkyria **sang a barrier** around the town for weeks, "the Singing Season.")* The villager: *"If we lose Valkyria, who knows what happens to this town?"*
 5. **The locked door.** The Cultist Fanatic was trying to get through **a seamless hidden door** in the shrine's back wall when he died. It's **still locked**, there's **no magic on it**, and **nobody has thieves' tools.** The shrine itself carries **faint abjuration**.
 6. **The Hillford pond is a portal to the [[Expanse]].** It's **conjuration magic ingrained in the pond**, with salt water below the surface. The **Oceanic Alliance** uses it to get inland. Anyone who can travel underwater could use it. **Hillford is how you get to Atlantis.**
 7. **Something was stolen from Atlantis's alliance.** One of the Oceanic Alliance's cities lost *"something very important,"* and they're searching for it. The fish-man may have been one of the searchers.
@@ -494,13 +496,15 @@ As he did, **the small fire in front of him burst into flame** and shot up towar
 10. **Úlfr keeps getting commanded.** It was Nectaria's *"Run"* last session and the fanatic's *"Flee"* this time. *"Every time."*
 11. **Aren and Red are in Wickthorn**, treating the wounded. **Howl** is in the shrine above.
 12. **Level 5** takes effect next session.
-13. **The repo clock.** Tommy didn't update it. Session 14 left it at **eight or nine days**, and about **three days** have passed since (the road to Hillford, the day off, and Wickthorn), so roughly **five or six days** remain, unconfirmed.
+13. **The repo clock.** Tommy didn't update it. Session 14 left it at **eight or nine days**, and about **three days** have passed since (the road to Hillford, the day off, and Wickthorn), so roughly **five or six days** remain, unconfirmed. *(Session 16: Tommy confirmed **five days** as the party entered the forest.)*
 
 *(Carrying forward: Nephthys's dress on [[Fire King Island]], Nectaria's "test of love" and her hold on Drolta, the Oracle's constructs, Aren's bell, Sorath's echo in Leif's spells, the creature in [[The Orb]], [[Haine]]'s too-large garment, and Asha's mother in the [[White Forest]].)*
 
 ---
 
 ## Next Session
+
+*(Played November 20, 2026: [[Session 16 Recap — We Are the Key]].)*
 
 Next session opens with **a blade at an angel's throat** and **a stranger in the fire.** The party is in a flooded chamber under the shrine. Drolta was just pulled back from death saves, Asha is low, and **the healers are back in town.** Then it's on to the [[White Forest]].
 

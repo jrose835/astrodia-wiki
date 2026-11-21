@@ -49,6 +49,10 @@ Leif **re-summoned her during the short rest**, and brought her into the vault w
 
 **Session 15: the scout.** Outside [[Valkyria]]'s shrine, Leif sent her in at dusk. She perched in the rafters through *"Damned owl. Get out of here"* until the leader said *"Just leave it be. It's just an owl."* She reported the room: a ritual table, a bed, **a hole into a flooded waterway**, two cultists by the door, one in charge at the back, and more below. In the fight she gave the party **Help** against the cultists. When the party went down the hole, the tunnel had **headroom for a swimmer but not for an owl**, so **she was left in the shrine above.** See [[Session 15 Recap — Gone Fishing]].
 
+## Session 16 — Still in the Rafters (November 20, 2026)
+
+From her perch in the shrine above, Howl saw **[[Ostrel]] and his cultists** regroup **outside the front** after [[Asmodeus]] dismissed them. Thanks to that, the party left through the water tunnel instead. *(The cult still doesn't seem to know she's anything but an owl.)* [[Leif Kalanchoe|Leif]] then sent her to **fly out and meet them in [[Wickthorn]]**. Sending her to scout an Academy **watchtower** at the forest's edge was ruled too risky. See [[Session 16 Recap — We Are the Key]].
+
 ## The Open Question
 
 Three separate threads now point at this owl:

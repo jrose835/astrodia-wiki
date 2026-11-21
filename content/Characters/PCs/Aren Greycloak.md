@@ -172,3 +172,17 @@ At session's end, undead were coming out of the woods. *"Y'all wanted undead."* 
 *(Kat was out. Aren traveled with the party in the background.)* See [[Session 15 Recap — Gone Fishing]].
 
 When the party reached burning **[[Wickthorn]]**, Aren and [[Harlan “Red” Reed|Red]] took over **triage** in the town's central courtyard, since they're the party's healers. When the villagers asked the party to rescue their angel, **[[Valkyria]]**, from the cult that took her, **the two of them stayed behind** with the wounded. At session's end she's still in Wickthorn. Meanwhile, below the angel's shrine, Drolta went down to a poisoned sting with no cleric in reach.
+
+### Session 16
+*(Kat was back.)* **Aren healed Wickthorn and named the enemy.** See [[Session 16 Recap — We Are the Key]].
+
+**A day of healing.** She and [[Harlan “Red” Reed|Red]] treated burns and smoke inhalation with magic and traditional medicine. A woman **laid her hands on both their shoulders** and prayed for their protection. Aren's Perception (**19**) caught it, and she answered in kind:
+
+> *"Thank you for your thoughts. May [[Pluto]] bless you back and allow you to live a long life before your time."*
+> *"The Solemn have sent their Agents upon the land to keep the peace as best we can. And it is our sacred duty to help wherever we can."*
+
+**The name.** Asked who'd attacked, the woman said they call themselves ***the [[Penitents of the Morning Star]]***. **Angels**, by Aren's Religion check, rank below the Agents and **aren't tied to any one Agent.** She also learned of **[[Valkyria]]'s Singing Season**, and that the angel loves music, especially the children's **Horn of Heaven**. She promised to perform for her.
+
+**She kept the promise.** Once Valkyria was back, Aren proposed the performance and gave a **solemn chant** (the Pluto equivalent of Gregorian chant, rolled as Religion) alongside Úlfr's drums. It was terrible, the children outshone them, and **everyone woke with Heroic Inspiration.**
+
+**The Satyrs.** At the forest's edge, Aren was the one who remembered to ask the [[S.A.T.O.]] about the **watchtowers**. **Level 6**, and Kat is sorting out Aren's feats with Tommy.

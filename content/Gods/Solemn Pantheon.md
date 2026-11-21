@@ -19,9 +19,19 @@ The priest identified the **Church of [[Dogmatika]]** as claiming a new deity **
 
 The village of **[[Wickthorn]]** is **protected by an angel of the Solemn**, **[[Valkyria]]**, who keeps a small shrine outside town. By her own account, **it is forbidden for her to harm a mortal creature**, though she can **aid** those who fight for her. A cult led by **[[Ostrel]]**, *"servants of... some star,"* chained her beneath her shrine and wanted her **alive, and singing.** See [[Session 15 Recap — Gone Fishing]].
 
+## Session 16 — The Order of Heaven (November 20, 2026)
+
+- **Hierarchy:** **the Solemn**, then **the [[Agents]]**, then **the angels**, *"the next rung below them."* **Angels are not tied to particular Agents.** The Agents have their own domains, while angels are *"broad... divine beings,"* holy in general. *(Aren's Religion check.)*
+- **[[Valkyria]]** on beings from beyond: *"Entities from far beyond our realm have made their way to Astrodia over the eons... We are aware of their presence, but **we do not directly interfere**."*
+- A Wickthorn woman prayed over Aren and Red in the Solemn's name. Aren answered with [[Pluto]]'s blessing: *"The Solemn have sent their Agents upon the land to keep the peace as best we can."*
+- **The Dark Lord [[Asmodeus]]** appeared to the party. See [[Darklords]] and [[Penitents of the Morning Star]].
+
+See [[Session 16 Recap — We Are the Key]].
+
 ## Related
 
 - [[Agents]] — the lesser gods
+- [[Valkyria]] — an angel on earth
 - [[Sanctuary in the Sky]] — their home
 - [[Darklords]] — the angels who fell
 - [[God of Dogmatika]] — the rival faith

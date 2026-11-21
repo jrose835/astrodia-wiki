@@ -97,6 +97,18 @@ Four tasks were rolled: **64, 99, 54, 40.** Tommy said **two would pass** and le
 
 *(This is the first time the White Forest task has been attributed to a Satyr. See [[Session 14 Recap — Invitation Only (Shillelagh her down)#Word from the Satyrs]].)*
 
+### Session 16 Results (November 20, 2026)
+
+Waiting for nightfall at the [[White Forest]]'s edge, the party realized nobody had ever asked about **the Academy's watchtowers**, and added it. The rolls were *"not great,"* so Tommy let them pick **two of three**. See [[Session 16 Recap — We Are the Key#Word from the Satyrs]].
+
+| Student | Task | Result |
+|---|---|---|
+| **[[Simone]]** | What do the **watchtowers** along the White Forest do? | **Success:** *"The towers monitor the return of the curse, and have communication with the main campuses to alert them if anything suspicious happens. They are also, in theory, to prohibit those from entering the forest, though that seems lower on their to-do list."* |
+| **[[Ersmatok Rostch]]** | Is magic conserved? | **Success:** *"Technically, energy cannot be created or destroyed. It can only be transformed. Nothing can come from nothing, and that is the same with magic itself. It's one of the governing forces of our universe."* |
+| **[[Myrna Nor]]** | History of [[Marseille]] | Not chosen |
+
+*(Ersmatok's answer sits awkwardly beside the [[WitchCrafters]]' verdict that the [[Golden Chalice]] **makes something from nothing**. If magic can't come from nothing, where does the chalice get it?)*
+
 ## Related
 
 - [[The Fourth Magic]] — the central mystery the S.A.T.O. is chasing

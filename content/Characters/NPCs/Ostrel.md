@@ -1,6 +1,6 @@
 ![[Pasted image 20261104224454.png]]
 
-**Ostrel** *(spelling from the map token; heard at the table as "Austral," "Ostra," and similar)* leads the band of hooded magic users who **burned [[Wickthorn]]** to find the angel **[[Valkyria]]**, then chained her in the flooded chamber beneath her shrine. By the villagers' account, his people claim to be ***"servants of somebody... some star."*** Who that is remains unknown.
+**Ostrel** *(spelling from the map token; heard at the table as "Austral," "Ostra," and similar)* leads the band of hooded magic users who **burned [[Wickthorn]]** to find the angel **[[Valkyria]]**, then chained her in the flooded chamber beneath her shrine. By the villagers' account, his people claim to be ***"servants of somebody... some star."*** In Session 16 they were named the **[[Penitents of the Morning Star]]**, and Ostrel was revealed to serve the Dark Lord **[[Asmodeus]]**, whom he calls *"master."*
 
 ## At Wickthorn
 
@@ -32,19 +32,35 @@ He cast **Healing Word** on himself, attacked Úlfr with the dagger and missed, 
 
 > *"None of this is worth this."* *(as heard)*
 
-He drew the knife across to **kill the angel**, and **the small fire in front of him burst into flame**, shot toward the sky, and **a figure appeared in it**: a man nobody in the party recognizes. That's where the session ended.
+He drew the knife across to **kill the angel**, and **the small fire in front of him burst into flame**, shot toward the sky, and **a figure appeared in it**. *(Later revealed in Session 16 to be the Dark Lord [[Asmodeus]], his master.)*
+
+## Under the Shrine (Session 16)
+
+See [[Session 16 Recap — We Are the Key]].
+
+His master stopped the knife:
+
+> *"Ostrel. **Who gave you permission to hurt a celestial?**"*
+> *"You said we could do whatever we wanted to get what we needed."*
+> *"Yes, but you, a mortal, do not have the right to mortally wound a being superior to you."*
+> ***"Yes, master."***
+
+Asmodeus then ordered him to hand over **a compass** with divination magic. Ostrel objected (*"Master, we need that"*) and was overruled. When [[Úlfr Kveld|Úlfr]] talked Asmodeus into clearing the room, ***"Begone. This is between us now,"*** Ostrel and his **surviving cultists meekly retreated** out the front of the shrine. [[Howl]] saw them gathered outside, and the party left by the water tunnel to avoid them. **He is still alive and at large.** Asmodeus's parting words suggest he may be replaced: ***"The next servant will be less agreeable."***
 
 ## Open Questions
 
-- **Who is "some star"?** *(Not established. The table reacted with "Guess who's back in town," as if they recognized it. Candidates the vault already holds: the **Morning Star** of the [[Darklords]], whose host is devil-like, and the star-readers and [[Professor Astellar|star tablet]] of [[Asha Nyvani Korré|Asha]]'s past.)*
-- **What does he want with an angel's song**, and what is the object in his pocket?
+- ~~**Who is "some star"?**~~ **Answered in Session 16:** the **Morning Star**. His cult is the [[Penitents of the Morning Star]], and his master is [[Asmodeus]].
+- **What does he want with an angel's song**, and what is the object in his pocket? *(Was it the compass?)*
+- **Where did he go**, and will he be back, or will *"the next servant"* come instead?
 - **What is behind the hidden door** his fanatic was trying to open?
 
 ## Related
 
 - [[Valkyria]] — his captive
 - [[Wickthorn]] — the village he burned
-- [[Session 15 Recap — Gone Fishing]]
+- [[Asmodeus]] — his master
+- [[Penitents of the Morning Star]] — his cult
+- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]]
 
 ## First Appeared
 

@@ -93,3 +93,40 @@ The party left the main road and went cross-country, roughly **parallel to the f
 - **A village the curse spared.** A Hillford drinker said **[[Wickthorn]]** was **one of the only villages on this half of [[Artmegía]] that the curse didn't touch.** Wickthorn turns out to be **protected by an angel of the Solemn**, **[[Valkyria]]**. *(The table didn't connect the two, but she's the obvious explanation.)* At session's end she is in the hands of [[Ostrel]]'s cult.
 
 See [[Session 15 Recap — Gone Fishing]].
+
+## Session 16 — Inside (November 20, 2026)
+
+See [[Session 16 Recap — We Are the Key]].
+
+![[Pasted image 20261120214321.png]]
+
+### What Wickthorn and Its Angel Know
+
+- **The Singing Season.** When the curse spread, **[[Valkyria]]** shielded [[Wickthorn]] by **singing a barrier for weeks** until the curse ended *"by some unknown means."* She arrived **when the curse began**, wasn't **strong enough** to protect more than one village, and has **never entered the forest.** She begged the party not to go: *"this unholy place."*
+- **[[Ward Stones]]** are ***"your only places of respite"*** inside. The witches probably made them. **[[Valkyria's Feather]]** points to the nearest once a day.
+- **The witches:** *"simply misunderstood women"* who **tapped into a power unknown to many**, **suffered for it**, and whose suffering *"paved the way for the others outside of the forest to flourish."* The **blonde woman in white** bound beside Asha's mother *"very well may be"* one.
+- **Her advice:** ***"In the forest, music has a lot of power... follow the keys."***
+- **What she wouldn't say:** whether the evil there is tied to the Dark Lord **[[Asmodeus]]**, or whether **the Dark Lords hold power in the forest**: ***"I dare not say."*** She also warned that the Dark Lords' interest in Asha makes the forest more dangerous for her.
+- **The Wickthorn mayor:** people go in chasing rumors of **witches**, and *"very few, if any, ever return."*
+
+### The Watchtowers, Explained
+
+The [[S.A.T.O.]] answered at last, through [[Simone]]: ***"The towers monitor the return of the curse, and have communication with the main campuses to alert them if anything suspicious happens. They are also, in theory, to prohibit those from entering the forest, though that seems lower on their to-do list."*** The party slipped past one **at night**. Tommy's map puts **[[Quandrix College]]** not far southeast of it.
+
+### From the Hill
+
+***An ocean of trees*** running for miles. **Some trees are still white. Others look as though they once were**, now **malformed and almost decomposed**. Detect Magic at the border shows **a clear line** between outside and inside, with **an overflowing amount of magic** coming from within.
+
+### The Veil
+
+The first step in brings the feeling of **a veil falling behind you.** Looking back, the open ground is **hazy, like a mirage.**
+
+### The Mega-Dungeon
+
+![[Pasted image 20261120215953.png]]
+
+Tommy's grid runs **A to P** by **1 to 12**. **Each square is miles across**, and **a couple of squares** make a day. Most squares are empty. The rest hold **encounters, events, puzzles, and ward stones**, placed by rolling dice for coordinates. **The party entered at P9**, on the eastern border, with **a week of food**, **five days** on the repo clock, and the feather's first reading: **strongest toward 10 o'clock** with 12 = west, so **west-southwest**.
+
+| Day | Square | Event |
+|---|---|---|
+| Entry night | **P9** | Entered under cover of darkness. Feather: faint 1:30, faint 12, stronger 10 (12 = west). Everyone reached **level 6** |

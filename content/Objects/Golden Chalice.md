@@ -238,4 +238,10 @@ Afterward a villager called the cloud *"a miracle,"* and one of the party said t
 - **Pouring something in and pouring it out**, without drinking.
 - **Enchanting the duplicate** as a decoy.
 
-**Repossession clock:** Tommy last put it at **8 or 9 days** (Session 14). About **three days** have passed since, so roughly **5 or 6 days** remain (estimated, unconfirmed). The Academy **cannot scry whoever is carrying it.**
+### Session 16 — Nothing from Nothing?
+
+[[Ersmatok Rostch]]'s answer to the Session 12 question finally came back: ***"Energy cannot be created or destroyed. It can only be transformed. Nothing can come from nothing, and that is the same with magic itself. It's one of the governing forces of our universe."*** That's in direct tension with **[[#VI. Something from Nothing]]**. Either the chalice breaks a law of the universe, which would explain *sinful*, or what it makes comes from somewhere. Unresolved. See [[Session 16 Recap — We Are the Key]].
+
+The chalice wasn't used this session. When the party wondered whether they could copy Asmodeus's compass with it, nobody could see how that would help.
+
+**Repossession clock:** **five days**, confirmed by Tommy as the party entered the [[White Forest]] (Session 16). The Academy **cannot scry whoever is carrying it**, and the table hopes the repo man won't follow them into the forest: *"Good luck finding us in here, Repo Man."*

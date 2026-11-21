@@ -168,3 +168,8 @@ At burning **[[Wickthorn]]**, Red and [[Aren Greycloak|Aren]] ran **triage** for
 > *"There's a lot of people injured here. I think it's best me and Aren stay here."*
 
 *("That guy's too nice. He can't stop himself from helping.")* At session's end he is still in Wickthorn. *(Also at the table, about the two of them: "I guess those lovebirds..." "That's not canon." "Not yet.")*
+
+### Session 16
+**Red stayed with the people.** See [[Session 16 Recap — We Are the Key]].
+
+In [[Wickthorn]] he spent the day **healing with his druid magic** and traditional medicine alongside [[Aren Greycloak|Aren]], and a grateful woman prayed over them both. He told the mayor the party's plans for the forest. When the party **turned down the town's supplies**, Red was already **helping rebuild**, putting up temporary shelters for families whose homes had burned. He went into the [[White Forest]] with the others at **P9**. **Level 6.**

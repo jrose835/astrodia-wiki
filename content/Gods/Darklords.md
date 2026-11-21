@@ -32,9 +32,22 @@ The priest explained that a **fringe sect** within the church believes the meteo
 
 > **Note — an uneasy echo:** the party has named itself **[[The Fallen]]**. Whether that resonance with the fallen angels is coincidence or foreshadowing is unresolved.
 
+## Session 16 — A Dark Lord Appears (November 20, 2026)
+
+See [[Session 16 Recap — We Are the Key]].
+
+- **[[Asmodeus]]**, ***"definitely a Dark Lord"*** per Tommy, appeared to the party as **a projection in a fire** beneath [[Valkyria]]'s shrine. He looks like **a corrupted, darker version** of the angel Valkyria, who knew him ***"before the rebellion."*** *(Whether he is the Morning Star himself, or one beneath him, isn't established.)*
+- **His cult** is the **[[Penitents of the Morning Star]]**, led in the field by [[Ostrel]]. They burned [[Wickthorn]] to get at Valkyria.
+- **What they want:** something whose whereabouts Valkyria is *"one of the few"* to know. And Asmodeus believes the party has been ***"touched by the one we seek."***
+- **Only a celestial may kill a celestial.** A mortal *"does not have the right to mortally wound a being superior to you."* Asmodeus also claimed he could **manifest in person** in a second, sacred ground or no.
+- **On the rise.** Wickthorn's townsfolk and mayor have heard that the Dark Lords' **followers are more active in recent months.**
+- **Valkyria on the rebellion:** ***"The records of time have greatly bastardized the events of that day."*** *(Said in response to a question about [[She Who Fell Before the First Fall]].)*
+
 ## Related
 
 - [[Solemn Pantheon]] · [[Agents]] — the pantheon they rebelled against
+- [[Asmodeus]] — a Dark Lord met in Session 16
+- [[Penitents of the Morning Star]] — the Morning Star's cult
 - [[Sanctuary in the Sky]] — the sanctuary they were cast from
 - [[Severance]] — they predate it
 - [[The Fallen]] — the party whose name echoes theirs

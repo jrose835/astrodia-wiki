@@ -14,6 +14,14 @@ Ersmatok's posting in Witherbloom's magic labs makes him the group's hands-on **
 
 Given a theory question after the [[WitchCrafters]] concluded the [[Golden Chalice]] makes **something from nothing**: **is magic conserved?** Can it be created or destroyed, or only change form? And once a type of magic exists, can it change type? No result yet. See [[Session 12 Recap — Something from Nothing#Word to the Satyrs]].
 
+## Session 16 — The Answer (November 20, 2026)
+
+Four sessions after the question, it came back *(heard at the table as "Erzba talk")*:
+
+> ***"Technically, energy cannot be created or destroyed. It can only be transformed. Nothing can come from nothing, and that is the same with magic itself. It's one of the governing forces of our universe."***
+
+That is hard to square with the [[Golden Chalice]], which the [[WitchCrafters]] said **makes something from nothing**, and which is "sinful" for exactly that. The second half of the question, whether magic can **change type**, wasn't addressed. See [[Session 16 Recap — We Are the Key]] and [[S.A.T.O.#Session 16 Results (November 20, 2026)]].
+
 ## Fellow Satyrs
 
 [[Myrna Nor]] · [[Simone]] · [[Tobin]] · [[Rosie]] · [[Quintilius]] — see [[S.A.T.O.]].

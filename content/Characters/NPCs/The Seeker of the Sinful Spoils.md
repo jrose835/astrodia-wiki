@@ -73,6 +73,10 @@ The count doesn't match: **nine Agents, only four known Spoils** — the party s
 
 At the [[Temple of Nephthys]], the party learned that [[Lady Nectaria]]'s vampires are after **the dress [[Nephthys]] wore in her human form**, which is kept on **[[Fire King Island]]** and said to **break chains and destroy unjust hierarchies.** Nobody at the table linked it to the **dress** among the Spoils, and nothing says the two are the same. **[[Haine]]**'s oversized woman's garment, which Tommy brought up again in his recap, is a third dress in play. See [[Session 14 Recap — Invitation Only (Shillelagh her down)]].
 
+### Session 16 — "The One We Seek" *(not connected at the table)*
+
+The Dark Lord **[[Asmodeus]]** told [[Valkyria]] that he and his cult are **searching for something** whose whereabouts she knows, then said the party had been ***"touched by the one we seek already,"*** while looking at **[[Asha Nyvani Korré|Asha]]**. Asha is one of the two party members **the Seeker has appeared to in dreams.** Whether *"the one we seek"* is the Seeker is **not established**. See [[Session 16 Recap — We Are the Key]].
+
 ## Connections
 
 - [[Golden Chalice]] — likely one of the Sinful Spoils.
@@ -82,6 +86,7 @@ At the [[Temple of Nephthys]], the party learned that [[Lady Nectaria]]'s vampir
 - [[Aleister the Invoker]] — possibly hunting the Spoils; theorized (Session 12) to be the Seeker.
 - [[She Who Fell Before the First Fall]] — theorized (Session 12) to be the Seeker.
 - [[Agents]] — the "one Spoil per Agent" theory.
+- [[Asmodeus]] — a Dark Lord seeking "the one we seek" (Session 16).
 
 ## First Appeared
 

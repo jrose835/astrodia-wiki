@@ -1,6 +1,6 @@
 ![[Pasted image 20261104202521.png]]
 
-**Wickthorn** *(the villager who named it first said "Thornwick," then corrected himself)* is a small village in western [[Artmegía]], **closer to the [[White Forest]] than [[Hillford]]** and on the party's road toward it. By local rumor it was **one of the only villages on this half of Artmegía that the White Forest curse spared.** It is protected by **an angel of the Solemn, [[Valkyria]]**, whose shrine sits **half an hour east** of town.
+**Wickthorn** *(the villager who named it first said "Thornwick," then corrected himself)* is a small village in western [[Artmegía]], **closer to the [[White Forest]] than [[Hillford]]** and on the party's road toward it. By local rumor it was **one of the only villages on this half of Artmegía that the White Forest curse spared.** It is protected by **an angel of the Solemn, [[Valkyria]]**, whose shrine sits **half an hour east** of town. Her song is why the curse spared it.
 
 ## Spared by the Curse
 
@@ -8,7 +8,11 @@ The tip came from a drinker at a nearby table in the [[Hillford]] tavern:
 
 > *"Apparently they were **protected from the curse** when it spread. One of the only few villages around here, on this half of Artmegia, that was spared."*
 
-He suggested the party stop there on the way to the forest. *(Not said at the table: the angel is the obvious explanation.)*
+He suggested the party stop there on the way to the forest.
+
+### The Singing Season *(Session 16)*
+
+A woman Aren and Red were treating explained it. When the curse spread, **Valkyria stood between the town and the forest and sang, without stopping, for weeks.** Her song raised **an impenetrable barrier**, and **the vines never once got in.** When the curse ended *"by some unknown means,"* she went back to her shrine to recover. Her visits have been less regular since. The town's children still play her **the Horn of Heaven**.
 
 ## The Burning (Session 15)
 
@@ -33,6 +37,17 @@ A villager (the **Noble** token on the map) thanked the party for a *"miracle,"*
 
 The village has little to pay with, but promised whatever it can provide.
 
+## Aftermath (Session 16)
+
+See [[Session 16 Recap — We Are the Key]].
+
+- The attackers were the **[[Penitents of the Morning Star]]**, a name the survivors overheard. They serve the **Morning Star** and the Dark Lord [[Asmodeus]].
+- **Aren and Red** healed the town all day. A woman **prayed over them** in thanks. Townsfolk had heard of **the Dark Lords' followers becoming more active.**
+- **Valkyria returned** like a shining beacon and alighted on **the fountain.** She apologized. The town blamed only *"those damn Penitents, and their Morning Star."* She asked them not to let hate *"rot you from the inside out."*
+- **The mayor** offered the party free lodging, food, and **supplies for the White Forest**. Úlfr talked the party into **declining** so the town could rebuild, and they **camped nearby**. Red helped put up temporary shelters. Valkyria rewarded the choice with advice: *"Music has power... follow the keys."*
+- The party's **performance** for Valkyria (Úlfr's drums, Aren's chant) was terrible. **The children with the Horn of Heaven** outshone them, and a divine energy lifted the whole town.
+- The mayor knows the forest only as cursed. People go in after **witches** and *"very few, if any, ever return."* The party warned him the cult **will try again.**
+
 ## The Shrine
 
 **Valkyria's shrine** is small and **built into a hillside**, with steps leading up to it and a marshy pool in front. Inside are a **ritual table**, a **bed**, and **a hole in the floor** that drops into a **flooded underground waterway.** The shrine carries **faint abjuration (protection) magic** throughout. Its back wall hides **a seamless, locked door** that the party found with the [[WitchCrafters' Parting Gifts|Clear-Sight Lens]] and couldn't open. Through the water passages, past a dive-under bend, lies **the chamber where Valkyria was held.**
@@ -40,11 +55,11 @@ The village has little to pay with, but promised whatever it can provide.
 ## Related
 
 - [[Valkyria]] — its protector
-- [[Ostrel]] — who burned it
+- [[Ostrel]] · [[Penitents of the Morning Star]] — who burned it
 - [[Hillford]] — the village a day back, where the party heard of it
 - [[White Forest]] — whose curse spared it
 - [[Artmegía]]
-- [[Session 15 Recap — Gone Fishing]]
+- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]]
 
 ## First Appeared
 

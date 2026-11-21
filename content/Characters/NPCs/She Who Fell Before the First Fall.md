@@ -34,9 +34,22 @@ Asked through Drolta's communion, [[Nephthys]] said the battle *"was even before
 
 **The link between the sect's figure and Dia's story is the table's, not established.** It would put her in the White Forest, which the party is heading for.
 
+## Session 16 — An Angel Reacts (November 20, 2026)
+
+[[Leif Kalanchoe|Leif]] asked the angel **[[Valkyria]]**, who predates the rebellion, about her. His Insight failed even with Guidance, but **she visibly reacted.** He couldn't tell whether it was a *"that's a fake story"* reaction or something else.
+
+> ***"The records of time have greatly bastardized the events of that day."***
+> *"The day of the rebellion, or the day that someone potentially fell?"*
+> ***"Perhaps both. Perhaps neither."***
+> *"It is in your best interest not to entertain legends and myths. They will only get you in more trouble."*
+
+She neither confirmed nor denied the story. She treated **"that day"** as one real event, misrecorded, and she warned them off it. The same night, the Dark Lord **[[Asmodeus]]** said the party had been ***"touched by the one we seek."*** Whether that is her is **not established.** See [[Session 16 Recap — We Are the Key]].
+
 ## Related
 
 - [[Darklords]] — the rebellion she may have caused
+- [[Valkyria]] — an angel who reacted to the name (Session 16)
+- [[Asmodeus]] — a Dark Lord seeking "the one we seek"
 - [[Dia]] · [[Morgana]] — Dia's tale of the one *"who fell before anyone else ever fell"* (linked at the table in Session 13)
 - [[White Forest]] — the forest *"supposed to remember"* her, if the two are the same figure
 - [[Sanctuary in the Sky]] — where she was exiled from

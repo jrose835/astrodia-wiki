@@ -137,6 +137,19 @@ He spent his **Heroic Inspiration** to talk it close, then **took the hook out.*
 
 **Under the shrine** he put a **Mind Spike** into [[Ostrel]] and asked [[Valkyria]] whether she could help if freed: *"I can aid you. But it is forbidden for me to harm a mortal creature."* With Drolta down, he **poured a healing potion down her throat** as a bonus action, then missed again with Eldritch Blast. *"I cannot hit tonight. ...Okay, at least I saved Drolta's life."*
 
+### Session 16
+**He read a Dark Lord's eyes, and asked an angel about his patron.** See [[Session 16 Recap — We Are the Key]].
+
+**Who's he looking at?** When **[[Asmodeus]]** offered a deal from the fire, Leif's Perception easily beat his attempt to hide where his attention was: **on Asha.** *"Asha, I think he's talking about you. He keeps looking your way sneakily."* He then gave Asha **Guidance** for the Mage Hand that knocked over Asmodeus's brazier.
+
+**She Who Fell.** He asked **[[Valkyria]]** about **[[She Who Fell Before the First Fall]]**. His Insight failed even with his own Guidance, but she **reacted**: *"The records of time have greatly bastardized the events of that day... Perhaps both. Perhaps neither."* She warned him off **legends and myths**.
+
+**His own question.** While she healed them (his **Warlock slots** came back), he asked *"selfishly"* about entities outside the Solemn Pantheon, *"something strong enough for a warlock to accidentally make a pact to."* Her answer: ***"Entities from far beyond our realm have made their way to Astrodia over the eons... We are aware of their presence, but we do not directly interfere."*** It's the angels' side of what [[Madame Verre]] told him in Session 12. His patron is **not of this world**, and heaven doesn't step in. See [[#Leif's Patron — The Whispering One]].
+
+**Bad jokes.** When the Wickthorn mayor offered the party the run of the town: *"We could burn it down again. Bring me caviar."* A healer who'd spent all day on burn victims just stared. *"Sorry, sorry. Bad jokes."*
+
+**[[Howl]]** watched from the shrine's rafters as the cultists regrouped outside, then flew out to meet the party in Wickthorn while they swam the tunnel back. **Level 6** on entering the [[White Forest]].
+
 ## Leif's Patron — The Whispering One
 
 As of Session 7, Leif's patron is known within [[The Fallen]] by the name **[[The Whispering One]]**, coined by [[Úlfr Kveld|Úlfr]]. *(Revealed in Session 12: its true name is ***Sorath*** — spelling as heard, unconfirmed.)* What is established:

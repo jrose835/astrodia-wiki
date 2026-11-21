@@ -37,6 +37,10 @@ Tobin has been **reassigned to the Oracle itself.** Meanwhile the [[Golden Chali
 
 Tobin's Oracle assignment came back: ***"Oracle's power being used to control constructs. Experimental artificial intelligence."*** *(as heard)* That fits the Session 11 theory that the **repo man is a construct** directed by the Oracle. **Clock: about eight or nine days.** See [[Hall of Oracles]] and [[Session 14 Recap — Invitation Only (Shillelagh her down)]].
 
+## Session 16 — Five Days (November 20, 2026)
+
+Tommy confirmed **five days** left on the repossession clock as [[The Fallen]] entered the [[White Forest]]. The table reckons the forest is a good place to be when it runs out. Separately, the [[S.A.T.O.]] learned that the **Academy's watchtowers** along the forest watch for **the curse's return** and report to **the main campuses**. See [[Session 16 Recap — We Are the Key]].
+
 ## Connections
 
 - [[The Academy of Arcane Arts]] — the program's parent institution.

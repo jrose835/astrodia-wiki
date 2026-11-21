@@ -152,3 +152,20 @@ The report was blunt with her, too: *the copy is not your mother, has no connect
 **Storm.** At burning **[[Wickthorn]]** she put out the smaller fires with **Warding Wind**, then used it to **steer Leif's chalice rain** onto the worst of them, like Storm from the X-Men.
 
 **At the shrine** she finally rolled her **Portent** dice (**20** and **8**) and gave the cult leader **the 8** on his Insight against Drolta's bluff, which scrambled his senses. She missed with **Shocking Grasp**, set a cultist on fire with **Fire Bolt**, and later **crit [[Ostrel]] with a Fire Bolt.** With Tommy nudging her toward spells she never uses, she cast **Shatter** and blew one cultist into the wall, dead. Then she drank **a healing potion**, which is the only reason the next sickle hit didn't drop her. She passed up her **Heroic Inspiration** twice.
+
+### Session 16
+**A Dark Lord was watching her, and she beat him with a brazier.** See [[Session 16 Recap — We Are the Key]].
+
+**Marked.** When **[[Asmodeus]]** appeared in the fire beneath [[Valkyria]]'s shrine, he said the party had been ***"touched by the one we seek already,"*** and [[Leif Kalanchoe|Leif]] caught him **looking at Asha.** *"Me? What do they need me for?"* She doesn't know. Neither does Valkyria (*"I do not sense any reason"*), who warned that being **a target of the Dark Lords** makes the [[White Forest]] even more dangerous for her. Her **Insight** read him as nefarious and self-serving.
+
+**The compass.** Her **Detect Magic** found **divination** on the compass Asmodeus wanted them to carry. She wouldn't touch it, not with him looking at her (*"the scene with the ring and Gandalf"*), and Identify needs a touch. Valkyria sang it to dust.
+
+**"We are the key."** When [[Úlfr Kveld|Úlfr]] demanded the cultists leave, she gave him her saved **Portent 20**, and her divination **clicked**. Words she didn't understand came into her mind, and she passed them to Úlfr to say:
+
+> ***"The way to the door is open... and we are the key."***
+
+Asmodeus took it as proof they knew more than they did, and cleared the room. Then she **knocked his fire over with Mage Hand** (Sleight of Hand **16** with Leif's Guidance). *"That's a wizard. Not a brain."* Asmodeus laughed (*"More clever than I gave you credit for"*), the connection broke, and **Valkyria's chains fell.** Valkyria: *"That was quite clever."* When Valkyria later said ***"follow the keys,"*** Asha asked Úlfr whether that was **the key** from her vision.
+
+**Her mother's companion.** The party asked Valkyria about the **golden-haired woman** Asha saw bound beside her mother (Session 9). Valkyria said witches are *"simply misunderstood women"* who suffered for a power few know of, and that the woman *"very well may be"* one.
+
+**At the forest's edge** she gave everyone **the fishing cheat codes** (line the hook, cast in front of the fish, jiggle it), and the party came back with a week of food. Her **Arcana and Detect Magic** found **a clear line** of overflowing magic at the border. She went in with the others at **P9**. **Level 6.**

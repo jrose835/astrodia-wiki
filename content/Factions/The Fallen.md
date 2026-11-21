@@ -76,6 +76,17 @@ See [[Session 15 Recap — Gone Fishing]].
 - **Level 5** takes effect next session. **The repossession clock** is roughly **5 or 6 days** (estimated).
 
 
+### As of Session 16 (November 20, 2026)
+
+See [[Session 16 Recap — We Are the Key]].
+
+- **[[Valkyria]] is free.** The figure in the fire was **[[Asmodeus]]**, a Dark Lord. He offered to free her if they'd **carry his compass**. Úlfr and Asha's Portent bluffed him into clearing the room (***"The way to the door is open, and we are the key"***), and Asha **knocked his fire over with Mage Hand.** Valkyria sang the compass to dust.
+- **A new enemy, maybe.** Asmodeus believes the party has been ***"touched by the one we seek,"*** and he was looking at **Asha.** His cult, the **[[Penitents of the Morning Star]]**, is still out there, and [[Ostrel]] got away. *"Add them to the list"*: the vampires, the Dark Lords, the Academy.
+- **They turned down Wickthorn's supplies** so the town could rebuild. Valkyria's boon: ***"In the forest, music has a lot of power... follow the keys."*** She also gave them **[[Valkyria's Feather]]**, which points to the forest's **[[Ward Stones]]**.
+- **They're in.** They passed an Academy watchtower at night and entered the **[[White Forest]]** at **P9** with **a week of food.** **Level 6.**
+- **The repossession clock is five days** (confirmed). The forest may be the safest place to be when it runs out.
+- **The whole party is together again.** Aren and Red rejoined after Wickthorn, and Howl is back with Leif.
+
 ## First Appeared
 
 Session 6 (May 31, 2026) — name chosen in the [[Lathen]] safehouse.

@@ -51,6 +51,14 @@ With five Satyr tasks outstanding, the party rolled them all at once (**30, 51, 
 
 **[[Professor Astellar]].** It wasn't one of the impossible tasks after all. The party chose not to go to [[Quandrix College]] for now, given the repo clock. See [[Session 13 Recap — Homecoming]].
 
+## Session 16 — The Watchtowers (November 20, 2026)
+
+With the party at the forest's edge, she answered what the [[The Academy of Arcane Arts|Academy]]'s towers along the [[White Forest]] are for:
+
+> ***"The towers monitor the return of the curse, and have communication with the main campuses to alert them if anything suspicious happens. They are also, in theory, to prohibit those from entering the forest, though that seems lower on their to-do list."***
+
+The party slipped past one at night. See [[Session 16 Recap — We Are the Key]].
+
 ## Fellow Satyrs
 
 [[Myrna Nor]] · [[Tobin]] · [[Rosie]] · [[Ersmatok Rostch]] · [[Quintilius]] — see [[S.A.T.O.]].
