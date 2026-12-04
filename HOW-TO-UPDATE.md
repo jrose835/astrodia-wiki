@@ -43,7 +43,7 @@ There are **two separate places** involved. Keeping them separate is deliberate.
    everything listed in `exclude-list.txt` (see "The spoiler firewall" below).
 2. **Applies overrides** — copies the files in `overrides/` on top of `content/` (this is
    where the campaign homepage and the public Úlfr page live).
-3. **Runs a safety gate** — scans `content/` for the murder-secret phrases and for any secret
+3. **Runs a safety gate** — scans `content/` for known secret phrases and for any secret
    file/folder/image. **If anything sensitive is found, it aborts and pushes nothing.**
 4. **Commits and pushes** to the `v5` branch on GitHub.
 
@@ -62,15 +62,15 @@ Obsidian vault  ──rsync (minus secrets)──▶  content/  ──git push�
 
 ## The spoiler firewall (important)
 
-The site is read by the **other players**, so Úlfr's secret (the killing of Snorri, witnessed
-by Kári) must never appear. Protection works at three layers:
+The site is read by the **other players**, so Úlfr's secrets must never appear. Protection
+works at three layers:
 
 1. **`exclude-list.txt`** — the main firewall. Anything listed is **never copied** into the
    project, so it can't reach GitHub or the site. Currently excluded:
    - `MyCharacters/` (your whole character workspace)
    - `DM meetings/`
    - `Astrodia/War Rock Mountains.md` (contains secret analysis)
-   - `Characters/NPCs/Kári.md`, `Characters/NPCs/Snorri.md`, `Objects/Snorri's notebook.md`
+   - The individual notes tagged `#secret` (listed by path in `exclude-list.txt`)
    - The loose `Session N.md` notes, matched by pattern so future sessions are covered too
      (only the polished `Session N Recap` notes publish)
    - Secret images (those embedded only in secret notes, e.g. Úlfr's dream images). **Images
@@ -91,7 +91,7 @@ So if you write something the players shouldn't see, do **one** of these:
   ```
 - Or add its path to `exclude-list.txt`.
 
-The safety gate only knows about the *current* murder secret's phrasing — it is a backstop,
+The safety gate only knows about the *current* secret's phrasing — it is a backstop,
 **not** a substitute for marking new secrets yourself.
 
 ---

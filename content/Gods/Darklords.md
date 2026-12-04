@@ -43,11 +43,16 @@ See [[Session 16 Recap — We Are the Key]].
 - **On the rise.** Wickthorn's townsfolk and mayor have heard that the Dark Lords' **followers are more active in recent months.**
 - **Valkyria on the rebellion:** ***"The records of time have greatly bastardized the events of that day."*** *(Said in response to a question about [[She Who Fell Before the First Fall]].)*
 
+## Session 17 — "This Forest Belongs to the Dark Lords" (December 2, 2026)
+
+A dying **[[Penitents of the Morning Star|Penitent of the Morning Star]]** in the [[White Forest]] claimed the forest for them: ***"This forest belongs to the Dark Lords anyway."*** He called the curse ***"glory"***, said ***"the glory of this forest will return,"*** and blamed **the witches** for stopping it. This is the first claim that **the curse was the Dark Lords' doing.** It comes from a fanatic, and it is not confirmed. His [[Penitent's Journal|journal]] adds that the cult is seeking **"the place where she fell."** See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Solemn Pantheon]] · [[Agents]] — the pantheon they rebelled against
 - [[Asmodeus]] — a Dark Lord met in Session 16
 - [[Penitents of the Morning Star]] — the Morning Star's cult
+- [[White Forest]] — claimed for the Dark Lords by a Penitent (Session 17)
 - [[Sanctuary in the Sky]] — the sanctuary they were cast from
 - [[Severance]] — they predate it
 - [[The Fallen]] — the party whose name echoes theirs

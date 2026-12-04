@@ -24,6 +24,7 @@ The Wickthorn mayor called their devotion *"general admiration"* of the Dark Lor
 | [[Ostrel]] | Leader of the Wickthorn cell | Fought under the shrine, Sessions 15–16. **Retreated alive** |
 | Cultist Fanatic | Kept watch at the shrine. Command, a demonic Spiritual Weapon | Killed by Drolta, Session 15 |
 | An imp | Hovered around Ostrel. Poison sting | Killed by Úlfr, Session 15 |
+| A robed Penitent (unnamed) | Alone in the [[White Forest]], carrying a journal *"for the Master"* | Cut from a spider's cocoon in M10, Session 17. **Refused Aren's healing and threw himself into a burning tree** |
 | ~10 hooded cultists | Ritual sickles, *"strange magic"* | Most killed. **The survivors retreated** with Ostrel |
 
 ## Methods
@@ -34,13 +35,37 @@ The Wickthorn mayor called their devotion *"general admiration"* of the Dark Lor
 - **A divination compass**, which Asmodeus offered the party and Valkyria destroyed.
 - **The limit:** a mortal may not kill a celestial, by Asmodeus's own rule.
 
+## Session 17 — In the White Forest (December 2, 2026)
+
+[[The Fallen]] cut a robed man out of a **phase spider's cocoon** in square **M10** of the [[White Forest]]. When [[Aren Greycloak|Aren]] tried to heal him, he recoiled: ***"Do not touch me with that foul, divine magic. You're a servant of the Agents, aren't you?"*** *(as heard)*
+
+> ***"This forest belongs to the Dark Lords anyway. It would be an honor to die here."***
+> ***"I am his penitent. The Morning Star."***
+> ***"I was not here to witness the glory of the curse."***
+> ***"Long enough to know that the glory of this forest will return."***
+> ***"It was beautiful till those witches stepped in."***
+
+Aren smacked him with her mace. He spat blood, said ***"Glory to the Morning Star,"*** and **threw himself into the burning tree.**
+
+### What the Cult Wants There
+
+His **[[Penitent's Journal]]**, written *"for the Master,"* describes **the place where "she" fell**: a **glassy crater half a mile across**, where **a wall of thorns still holds her** and **will open to the right song.** *"We have no song. **Our priest believes the angel at Wickthorn will give it to us.**"*
+
+- **That's why they took [[Valkyria]].** [[Ostrel]] needed her **alive and singing** (Session 15).
+- **They claim the curse.** By this Penitent's account the curse was **the Dark Lords' glory**, and **the witches** ended it.
+- **"Our priest"** is unidentified. **"The Master"** may be [[Asmodeus]].
+- **"We will not speak her name here."** The party suspects [[She Who Fell Before the First Fall]].
+
+He may be the **hooded figure** a white tree saw heading northwest from the N11 ward stone. See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Darklords]] — the Morning Star and his fallen angels
 - [[Asmodeus]] · [[Ostrel]]
 - [[Valkyria]] · [[Wickthorn]] — their target
 - [[Solemn Pantheon]] — what they turned against
-- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]]
+- [[Penitent's Journal]] · [[White Forest]]
+- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 

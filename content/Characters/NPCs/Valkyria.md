@@ -89,6 +89,12 @@ When [[Asha Nyvani Korré|Asha]] knocked over the brazier, **the chains broke.**
 - **On the witches:** *"Mortals often have certain connotations of witches. But **witches are simply misunderstood women**."* She hasn't met them but **knows their plight**: *"The witches of the White Forest have tapped into a power unbeknownst to many in this land, and they have suffered for it. But **their suffering has paved the way for the others outside of the forest to flourish**."* They probably made the ward stones (*"I believe so"*). The **golden-haired woman** in Asha's vision *"very well may be"* a witch.
 - **On hate:** to the villagers who blamed the Penitents: ***"Please do not hold that hate in your heart for any other mortal beings. It will only rot you from the inside out, as it has them."***
 
+## Session 17 — What the Cult Wanted From Her (December 2, 2026)
+
+A **[[Penitent's Journal]]** found in the [[White Forest]] explains why [[Ostrel]] needed her alive and singing. A **wall of thorns** in the forest holds *"her"* (possibly [[She Who Fell Before the First Fall]]) and **opens to the right song.** *"We have no song. **Our priest believes the angel at Wickthorn will give it to us.**"*
+
+That fits what she told the party: ***"In the forest, music has a lot of power."*** It also fits her own Singing Season, when her song held the curse's vines back from [[Wickthorn]]. Whether she knows the song, and whether that is what she ***"dare not say,"*** is unknown. See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Wickthorn]] — the village she protects
@@ -99,7 +105,8 @@ When [[Asha Nyvani Korré|Asha]] knocked over the brazier, **the chains broke.**
 - [[Darklords]] — the angels who fell
 - [[She Who Fell Before the First Fall]]
 - [[White Forest]] — whose curse she sang back from Wickthorn
-- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]]
+- [[Penitent's Journal]]
+- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 

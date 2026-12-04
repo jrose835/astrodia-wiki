@@ -54,13 +54,18 @@ Asmodeus then ordered him to hand over **a compass** with divination magic. Ostr
 - **Where did he go**, and will he be back, or will *"the next servant"* come instead?
 - **What is behind the hidden door** his fanatic was trying to open?
 
+## Why He Needed Her Singing (Session 17)
+
+A Penitent's **[[Penitent's Journal|journal]]**, found in the [[White Forest]], says a **wall of thorns** there **opens to the right song**, and that ***"our priest believes the angel at Wickthorn will give it to us."*** That is the plan Ostrel was carrying out when he told [[Valkyria]] *"All you have to do is sing for us."* Whether Ostrel is **"our priest"** is not established. See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Valkyria]] — his captive
 - [[Wickthorn]] — the village he burned
 - [[Asmodeus]] — his master
 - [[Penitents of the Morning Star]] — his cult
-- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]]
+- [[Penitent's Journal]]
+- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 

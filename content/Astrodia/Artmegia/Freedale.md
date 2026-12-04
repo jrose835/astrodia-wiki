@@ -54,6 +54,10 @@ Her family knew where to go because **[[Morgana]] told them.** The witch kept a 
 
 She remembered the tower as haunted, remembered Morgana by name, and learned from the party that Morgana was dead. *"A great witch."*
 
+## The Same Vines, Inside the Forest (Session 17)
+
+Deep in the [[White Forest]], a petrified black tree the party cut down at square N11 was **hollow, packed with thorny vines** that had grown up from underground. A History check placed them at once: **the same vines and thorns that swallowed Freedale.** They all lead **northwest.** See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Morgana]] — the witch of the tower

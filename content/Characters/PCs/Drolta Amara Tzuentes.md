@@ -206,3 +206,8 @@ Ysmene gave her a quiet hug. *(The girl's name was heard as "Santa"; unconfirmed
 
 ### Session 16
 **Recovering.** See [[Session 16 Recap — We Are the Key]]. Fresh off death saves, Drolta was among the four under the shrine when **[[Asmodeus]]** appeared in the fire. She was healed with the others by **[[Valkyria]]** and swam out through the tunnel. At the forest's edge she hunted with the rest, during a run of natural 20s, and the party went into the [[White Forest]] with **a week of food.** **Level 6.**
+
+### Session 17
+**Radiant fire.** See [[Session 17 Recap — The Right Song]].
+
+Drolta went first in the spider fight (initiative **20**). She conjured her pact weapon, cut a swarm off Red's lion with **Hexblade's Curse** (*"missing the target but hitting the smaller targets"*), and spent a **Luck point** to hit the second phase spider. When it **bit her for 22**, **a radiant flame burst out of her** and **burned the spider to a crisp** with its jaws still in her. She ended the fight on **16 of 38.**

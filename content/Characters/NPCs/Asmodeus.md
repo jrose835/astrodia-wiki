@@ -70,6 +70,10 @@ The fire went out and **Valkyria's chains broke.** *("He's a chill dude. I'm a f
 - **Is he the Morning Star**, or one of the Dark Lords beneath him?
 - **Does he hold power in the White Forest?** Valkyria: *"I dare not say."*
 
+## Session 17 — "For the Master" (December 2, 2026)
+
+A Penitent who died in the [[White Forest]] kept a **[[Penitent's Journal|journal]]** addressed ***"For the Master,"*** about **the place where "she" fell** and **a wall of thorns** that opens **to the right song.** Ostrel calls Asmodeus master, so it may be addressed to him. *(Not established.)* If so, the thing he is ***"searching for"***, whose whereabouts Valkyria knows, may be **her**. The same Penitent said ***"This forest belongs to the Dark Lords."*** See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Darklords]] — the fallen angels he belongs to
@@ -77,7 +81,8 @@ The fire went out and **Valkyria's chains broke.** *("He's a chill dude. I'm a f
 - [[Valkyria]] — who knew him before the rebellion
 - [[Asha Nyvani Korré]] — the one he was watching
 - [[She Who Fell Before the First Fall]]
-- [[Session 16 Recap — We Are the Key]]
+- [[Penitent's Journal]]
+- [[Session 16 Recap — We Are the Key]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 

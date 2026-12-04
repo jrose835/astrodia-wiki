@@ -13,16 +13,17 @@
 
 | Day | Square | Reading *(12 o'clock = west)* | Notes |
 |---|---|---|---|
-| Entry night | **P9** | Faint at **~1:30**, faint at **~12**, **slightly stronger at ~10** | The strongest pull is **west-southwest**. The fainter ones point west and northwest. |
+| Entry night | **P9** | Faint at **~1:30**, faint at **~12**, **slightly stronger at ~10** | The strongest pull is **west-southwest**. The fainter ones point west and northwest. The party followed it southwest to the **N11** ward stone (Session 17) |
+| Night 2 | **M10** | Flashes **back southeast** | Toward the **N11** stone they had just left. Lesson: get a couple of squares away from a known stone before using it |
 
-*(The reading gave three glows of different strengths, not one direction. That may mean several stones at different distances.)*
+*(Session 17 ruling: the feather points to the **nearest** stone only, and **resets at midnight.** The three glows at P9 were, per Tommy, *"a mistake on my part"*, a one-time freebie.)*
 
 ## Related
 
 - [[Valkyria]] — whose wing it came from
 - [[Ward Stones]] — what it finds
 - [[White Forest]]
-- [[Session 16 Recap — We Are the Key]]
+- [[Session 16 Recap — We Are the Key]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 

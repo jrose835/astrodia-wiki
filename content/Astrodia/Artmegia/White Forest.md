@@ -130,3 +130,39 @@ Tommy's grid runs **A to P** by **1 to 12**. **Each square is miles across**, an
 | Day | Square | Event |
 |---|---|---|
 | Entry night | **P9** | Entered under cover of darkness. Feather: faint 1:30, faint 12, stronger 10 (12 = west). Everyone reached **level 6** |
+| Day 1, dawn | **O10** | Empty. Black trees are the **same species** as the white ones, corrupted and **petrified**. Southwest scouted: something there |
+| Day 1, afternoon | **N11** | **First [[Ward Stones|ward stone]]**, the forest's **southernmost**. Carvings in the clearing. A white tree: *"Witches"* made it; a hooded figure went **northwest** |
+| Night 1 | **N11** | Long rest. **Shared dream** of people trapped in vines. A felled black tree is **hollow and full of Freedale's curse vines**, all leading **northwest** |
+| Day 2 | **M10** | **Phase spiders.** A cocooned **[[Penitents of the Morning Star|Penitent]]** and his [[Penitent's Journal|journal]]. **93 hours** left on the repo clock |
+
+## Session 17 — The First Squares (December 2, 2026)
+
+See [[Session 17 Recap — The Right Song]]. Tommy's rules for traveling the forest are in [[Session 17 Recap — The Right Song#The Rules of the Forest]].
+
+### The Two Kinds of Tree
+
+- The **white trees and the black, gnarled, thorny trees are the same species.** The black ones are white trees that were **corrupted**. They are **petrified**, preserved but not growing.
+- The white trees are **young**: new growth after a great destruction. *It looks as though the whole forest was once black.*
+- **The ground around the black trunks is warped and risen**, as if something **burrowed away** from them.
+- A white tree, through Speak with Plants: the old trees were **petrified by the curse.** It was ***"born after the curse."*** The petrified trees **don't answer.**
+
+### Freedale's Vines, Inside the Trees
+
+A black tree [[Úlfr Kveld|Úlfr]] felled at N11 was **hollow**, its trunk **filled with thorny vines** grown up **from underground.** They are **the same vines and thorns that swallowed [[Freedale]]**, and the same ones in the party's shared dream. Pulled on, they shift the ground **northwest** from every side, *"as if from a central point."*
+
+### The Shared Dream
+
+The party's first night inside, at the N11 ward stone, everyone dreamed the same thing: **a small girl trapped in vines**, **petrified people caught in vines**, and **someone with red eyes and black hair**, one figure corrupting and another afraid. The trees in the dream looked like **the black trees.** Are there **people inside the petrified trees**? Unknown.
+
+### The Cult's Story of the Curse
+
+A dying **[[Penitents of the Morning Star|Penitent of the Morning Star]]**, cut from a spider's cocoon in M10: ***"This forest belongs to the Dark Lords anyway."*** He called it ***"the glory of the curse,"*** said ***"the glory of this forest will return,"*** and ***"It was beautiful till those witches stepped in."*** By the cult's account, **the curse was the Dark Lords' work, and the witches ended it.** *(Compare Session 7: nobody knew what stopped the curse.)*
+
+### The Wall of Thorns
+
+His **[[Penitent's Journal|journal]]** describes ***"the place where she fell"***: **a crater half a mile across, glassy at the center**, where **a wall of thorns still holds her** and ***"will open to the right song."*** The party suspects **[[She Who Fell Before the First Fall]]**. *(Not established.)*
+
+### Hazards
+
+**Phase spiders and spider swarms** in the black-tree stretch of M10, thick with webs. They cocoon prey and digest it alive.
+

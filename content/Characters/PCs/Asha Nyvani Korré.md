@@ -169,3 +169,10 @@ Asmodeus took it as proof they knew more than they did, and cleared the room. Th
 **Her mother's companion.** The party asked Valkyria about the **golden-haired woman** Asha saw bound beside her mother (Session 9). Valkyria said witches are *"simply misunderstood women"* who suffered for a power few know of, and that the woman *"very well may be"* one.
 
 **At the forest's edge** she gave everyone **the fishing cheat codes** (line the hook, cast in front of the fish, jiggle it), and the party came back with a week of food. Her **Arcana and Detect Magic** found **a clear line** of overflowing magic at the border. She went in with the others at **P9**. **Level 6.**
+
+### Session 17
+**Looking for her mother, one square at a time.** See [[Session 17 Recap — The Right Song]].
+
+The party said its goal out loud: **find Asha's mother**, who may shed light on the artifacts and the forest. Asha (Investigation **+7**) did much of the **scouting**, and her first scout found *something* to the southwest, where the first **[[Ward Stones|ward stone]]** turned out to be. When Red asked a white tree about **her mother, or any maternal figure**, it said **a hooded figure** had passed by *"not too long ago,"* heading **northwest.** Who it was is unknown.
+
+Her **Portent** that morning: **11 and 5.** In the spider fight she landed a two-die **Fire Bolt**, called out her hawk **Astra**, and dropped a **Flaming Sphere** into the swarm's tree. The swarm burned, and so did the tree.

@@ -173,3 +173,11 @@ At burning **[[Wickthorn]]**, Red and [[Aren Greycloak|Aren]] ran **triage** for
 **Red stayed with the people.** See [[Session 16 Recap — We Are the Key]].
 
 In [[Wickthorn]] he spent the day **healing with his druid magic** and traditional medicine alongside [[Aren Greycloak|Aren]], and a grateful woman prayed over them both. He told the mayor the party's plans for the forest. When the party **turned down the town's supplies**, Red was already **helping rebuild**, putting up temporary shelters for families whose homes had burned. He went into the [[White Forest]] with the others at **P9**. **Level 6.**
+
+### Session 17
+**He talked to the trees.** See [[Session 17 Recap — The Right Song]].
+
+- **The trees.** With Leif he worked out that the black trees are **petrified** white trees. At the N11 **[[Ward Stones|ward stone]]** he cast **Speak with Plants** (*"let me talk to it first before you piss it off"*): a white tree told him **witches** made the stone, it was **born after the curse**, a **hooded figure** went **northwest**, and **N11 is the southernmost stone.** A petrified tree didn't answer *"Hey, brother."*
+- **The vines.** His idea, and a Perception **20**: he hauled on the vines inside the felled tree, and the ground shifted **northwest**, every time. Úlfr gave him a Bardic Inspiration: *"Go forth."*
+- **The spiders.** As a **lion** he bit a phase spider twice with pack tactics, got **engulfed by a swarm**, roared, and rolled in the dirt until Drolta and Úlfr scraped it off. He talked Aren out of burning the forest. Then he **grabbed the cocoon** out of the burning tree and tore it open.
+- **The Penitent.** Asked if he was behind the petrified trees, the man said he hadn't been there *"to witness the glory of the curse."* *"Sounds like a yes."* Red wanted to eat him. Afterward Red put the fire out with **Create Water.**

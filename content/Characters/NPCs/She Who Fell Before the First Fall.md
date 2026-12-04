@@ -45,6 +45,16 @@ Asked through Drolta's communion, [[Nephthys]] said the battle *"was even before
 
 She neither confirmed nor denied the story. She treated **"that day"** as one real event, misrecorded, and she warned them off it. The same night, the Dark Lord **[[Asmodeus]]** said the party had been ***"touched by the one we seek."*** Whether that is her is **not established.** See [[Session 16 Recap — We Are the Key]].
 
+## Session 17 — "The Place Where She Fell" (December 2, 2026)
+
+A **[[Penitents of the Morning Star|Penitent of the Morning Star]]** died in the [[White Forest]] carrying a **[[Penitent's Journal|journal]]**:
+
+> *For the Master. **The place where she fell** is as described: **a crater half a mile across, the earth glassy at the center.** We are told **the wall of thorns still holds her**, and that it will **open to the right song.** We have no song. Our priest believes the angel at Wickthorn will give it to us. ... **We will not speak her name here.***
+
+At the table: ***"I have a feeling this is probably She Who Fell Before the First Fall."*** A **glassy crater** is what a **falling meteor** leaves, and the sect paints her as **a small flaming meteor.** It would also fit [[Dia]]'s story of the one *"the forest itself is supposed to remember."*
+
+**Not established.** The journal never names her. If it is her, then she is **held** in the forest, **behind a wall of thorns**, the cult of the Morning Star is **trying to reach her**, and the way in is **a song**, which they hoped to get from [[Valkyria]], the angel who reacted to her name. See [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Darklords]] — the rebellion she may have caused
@@ -55,7 +65,8 @@ She neither confirmed nor denied the story. She treated **"that day"** as one re
 - [[Sanctuary in the Sky]] — where she was exiled from
 - [[Temple of Venus]] — home of the mural
 - [[The Seeker of the Sinful Spoils]] — the party's theory
-- [[Session 12 Recap — Something from Nothing]]
+- [[Penitent's Journal]] — *"the place where she fell"* (Session 17)
+- [[Session 12 Recap — Something from Nothing]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 

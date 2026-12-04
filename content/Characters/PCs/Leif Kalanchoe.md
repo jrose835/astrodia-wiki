@@ -150,6 +150,13 @@ He spent his **Heroic Inspiration** to talk it close, then **took the hook out.*
 
 **[[Howl]]** watched from the shrine's rafters as the cultists regrouped outside, then flew out to meet the party in Wickthorn while they swam the tunnel back. **Level 6** on entering the [[White Forest]].
 
+### Session 17
+**The ward stone, and a better Eldritch Blast.** See [[Session 17 Recap — The Right Song]].
+
+Leif helped Red read the trees (the black ones are **petrified**) and investigated the first **[[Ward Stones|ward stone]]** (**17**). He found it **hums** a tone, and that **carvings** are singed into the clearing around it: five concentric rings, cardinal lines, and small circles on and between the rings. He gave out **Guidance** freely. In the hooded-figure discussion he mentioned his **patron's name, Sora**, and that he **still hasn't been able to contact** it.
+
+In the spider fight his **new feat** let [[Howl]] attack (one damage). His **Eldritch Blast**, now **two beams**, destroyed a whole swarm: ***"Maybe being a warlock ain't so bad after all."*** Then **Land's Aid** sent thorns and vines to drag fleeing spiders back into the fire and healed a companion.
+
 ## Leif's Patron — The Whispering One
 
 As of Session 7, Leif's patron is known within [[The Fallen]] by the name **[[The Whispering One]]**, coined by [[Úlfr Kveld|Úlfr]]. *(Revealed in Session 12: its true name is ***Sorath*** — spelling as heard, unconfirmed.)* What is established:

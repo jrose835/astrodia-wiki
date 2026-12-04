@@ -53,6 +53,10 @@ Leif **re-summoned her during the short rest**, and brought her into the vault w
 
 From her perch in the shrine above, Howl saw **[[Ostrel]] and his cultists** regroup **outside the front** after [[Asmodeus]] dismissed them. Thanks to that, the party left through the water tunnel instead. *(The cult still doesn't seem to know she's anything but an owl.)* [[Leif Kalanchoe|Leif]] then sent her to **fly out and meet them in [[Wickthorn]]**. Sending her to scout an Academy **watchtower** at the forest's edge was ruled too risky. See [[Session 16 Recap — We Are the Key]].
 
+## Session 17 — Into the White Forest (December 2, 2026)
+
+Howl flew **aerial scouting** for the party's forest squares, which Tommy folds into the hour-long scouting checks, and watched from treetop height in the spiders' square (M10). Leif's **new feat** lets him command her to **attack**: she went after a spider swarm for one slashing damage (*"What's the point?"*). Later she **pecked at the cocoon** holding the Penitent while Red tore at the webs. See [[Session 17 Recap — The Right Song]].
+
 ## The Open Question
 
 Three separate threads now point at this owl:

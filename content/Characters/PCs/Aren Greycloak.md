@@ -186,3 +186,10 @@ When the party reached burning **[[Wickthorn]]**, Aren and [[Harlan “Red” Re
 **She kept the promise.** Once Valkyria was back, Aren proposed the performance and gave a **solemn chant** (the Pluto equivalent of Gregorian chant, rolled as Religion) alongside Úlfr's drums. It was terrible, the children outshone them, and **everyone woke with Heroic Inspiration.**
 
 **The Satyrs.** At the forest's edge, Aren was the one who remembered to ask the [[S.A.T.O.]] about the **watchtowers**. **Level 6**, and Kat is sorting out Aren's feats with Tommy.
+
+### Session 17
+**"We must cleanse the forest of such filth."** See [[Session 17 Recap — The Right Song]].
+
+Aren wanted the spiders of M10 **dead**, and was *"truly, truly contemplating starting a forest fire"* until Red talked her down. She went toe to toe with a **phase spider** (**20 damage** in one turn: 11 piercing, 9 poison) and fought with **Guiding Bolt** (two misses, one off her Heroic Inspiration) and **Sacred Flame** (**8** and **15 radiant**). Úlfr's **Healing Word** brought her back up. *(Her **max HP**, stuck at 20 since the vampire fight, was corrected to **38.**)*
+
+**The Penitent.** She cast **Cure Wounds** on the man cut from the cocoon, and he **recoiled from her divine magic**: *"You're a servant of the Agents, aren't you?"* She heard him out with her mace raised. He said he was the **Morning Star's penitent** and called the curse **glory**. Then she **smacked him across the face, non-lethally.** He jumped into the burning tree. When Asha's Flaming Sphere set that tree alight, Aren pointed out: *"Look, I already suggested arson and somebody shot me down."*

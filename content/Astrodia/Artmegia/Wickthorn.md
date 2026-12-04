@@ -52,6 +52,10 @@ See [[Session 16 Recap — We Are the Key]].
 
 **Valkyria's shrine** is small and **built into a hillside**, with steps leading up to it and a marshy pool in front. Inside are a **ritual table**, a **bed**, and **a hole in the floor** that drops into a **flooded underground waterway.** The shrine carries **faint abjuration (protection) magic** throughout. Its back wall hides **a seamless, locked door** that the party found with the [[WitchCrafters' Parting Gifts|Clear-Sight Lens]] and couldn't open. Through the water passages, past a dive-under bend, lies **the chamber where Valkyria was held.**
 
+## Why the Cult Came (Session 17)
+
+A Penitent's **[[Penitent's Journal|journal]]**, found in the [[White Forest]], gives the reason for the attack: a wall of thorns in the forest **opens to the right song**, and ***"our priest believes the angel at Wickthorn will give it to us."*** See [[Valkyria]] and [[Session 17 Recap — The Right Song]].
+
 ## Related
 
 - [[Valkyria]] — its protector
@@ -59,7 +63,7 @@ See [[Session 16 Recap — We Are the Key]].
 - [[Hillford]] — the village a day back, where the party heard of it
 - [[White Forest]] — whose curse spared it
 - [[Artmegía]]
-- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]]
+- [[Session 15 Recap — Gone Fishing]] · [[Session 16 Recap — We Are the Key]] · [[Session 17 Recap — The Right Song]]
 
 ## First Appeared
 
