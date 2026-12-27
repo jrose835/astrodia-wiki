@@ -157,6 +157,21 @@ Leif helped Red read the trees (the black ones are **petrified**) and investigat
 
 In the spider fight his **new feat** let [[Howl]] attack (one damage). His **Eldritch Blast**, now **two beams**, destroyed a whole swarm: ***"Maybe being a warlock ain't so bad after all."*** Then **Land's Aid** sent thorns and vines to drag fleeing spiders back into the fire and healed a companion.
 
+### Session 18
+*(Emily was out. Tommy ran Leif.)* See [[Session 18 Recap — Speak What Was]].
+
+**Guinea pig.** Leif did the things nobody else wanted to do first. He sent **[[Howl]]** to the cabin window and looked through her eyes (furnished, nobody home). He **knocked on the door** of [[The Winter Cabin]], with Úlfr's Bardic Inspiration, and pushed it open. And he **opened the first gift.** *("You don't need to tell Emily that we used Leif as a guinea pig.")*
+
+**His secret is still his.** Held in his chair like the rest, Leif said *"I'm allergic to mushrooms,"* and got up. That's a placeholder. Tommy had him say **something** that satisfied the cabin and will ask Emily what it was, so the moment stays hers. *(The party already knows about the warlock pact. See [[#The Warlock Reveal (Session 6)]].)*
+
+**His gift:** *"For the one who carries a promise they have yet to fulfill."* Tommy, as Leif, gave the table the hint: another word for a promise is **a pact**, and Leif doesn't know how to fulfill his, or even its terms. His ornament: a huge winged figure with **purple and green eyes** looming over the scene, four white hooded figures in front. See [[The Winter Cabin#The Ornaments]].
+
+**[[Santa Claws]].** His **Detect Thoughts** gave the party the line of the night:
+
+> ***"I'm finally free. I can feel her presence growing. I will kill these witches for how they imprisoned her."***
+
+His **Eldritch Blast** needed an 18 and mostly didn't get it: one hit for 10 in three volleys. He used **Adrenaline Rush** to dash to a window for the last of them.
+
 ## Leif's Patron — The Whispering One
 
 As of Session 7, Leif's patron is known within [[The Fallen]] by the name **[[The Whispering One]]**, coined by [[Úlfr Kveld|Úlfr]]. *(Revealed in Session 12: its true name is ***Sorath*** — spelling as heard, unconfirmed.)* What is established:

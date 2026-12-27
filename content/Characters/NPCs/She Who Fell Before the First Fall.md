@@ -55,9 +55,20 @@ At the table: ***"I have a feeling this is probably She Who Fell Before the Firs
 
 **Not established.** The journal never names her. If it is her, then she is **held** in the forest, **behind a wall of thorns**, the cult of the Morning Star is **trying to reach her**, and the way in is **a song**, which they hoped to get from [[Valkyria]], the angel who reacted to her name. See [[Session 17 Recap — The Right Song]].
 
+## Session 18 — "Her Presence Growing" (December 23, 2026)
+
+Two more things in the [[White Forest]] that may bear on her. **Neither names her.**
+
+- **A second "her."** A lesser Dark Lord the party freed from a witches' prison ([[Santa Claws]]) had this on the surface of his mind: ***"I can feel her presence growing. I will kill these witches for how they imprisoned her."*** The Penitent's journal has a wall of thorns that ***"still holds her."*** The table took them for the same person: *"whoever's in the crater,"* *"the person that's stuck in the trees."* If so, **the witches put her there**, and she is **getting stronger.**
+- **The ornaments.** Pictures found in [[The Winter Cabin#The Ornaments|the same cabin]] show **a winged being with purple and green eyes**: whole and looming in one, **bound in thorns and weeping** in another, and in a third, a thorn-crowned woman lifting **a red orb.** The party reads them as the birth of the curse. Whether the winged being is She Who Fell is **not established**, and the tree-top angel that came with them looks like [[Valkyria]], not like her.
+
+See [[Session 18 Recap — Speak What Was]].
+
 ## Related
 
 - [[Darklords]] — the rebellion she may have caused
+- [[Santa Claws]] — a lesser Dark Lord who spoke of an imprisoned "her" (Session 18)
+- [[The Winter Cabin]] — the ornaments
 - [[Valkyria]] — an angel who reacted to the name (Session 16)
 - [[Asmodeus]] — a Dark Lord seeking "the one we seek"
 - [[Dia]] · [[Morgana]] — Dia's tale of the one *"who fell before anyone else ever fell"* (linked at the table in Session 13)

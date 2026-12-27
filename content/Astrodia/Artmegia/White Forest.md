@@ -134,6 +134,13 @@ Tommy's grid runs **A to P** by **1 to 12**. **Each square is miles across**, an
 | Day 1, afternoon | **N11** | **First [[Ward Stones|ward stone]]**, the forest's **southernmost**. Carvings in the clearing. A white tree: *"Witches"* made it; a hooded figure went **northwest** |
 | Night 1 | **N11** | Long rest. **Shared dream** of people trapped in vines. A felled black tree is **hollow and full of Freedale's curse vines**, all leading **northwest** |
 | Day 2 | **M10** | **Phase spiders.** A cocooned **[[Penitents of the Morning Star|Penitent]]** and his [[Penitent's Journal|journal]]. **93 hours** left on the repo clock |
+| Day 2, later | **N11** | Back to the first stone. Its carvings are **a musical staff**: four measures of a song. Food foraged |
+| Night 2 | **N11** | Long rest |
+| Day 3 | **M10** | Passed through. Northwest scouted: L9 looks *"more white than usual"* |
+| Day 3, later | **L9** | **Snow**, and **[[The Winter Cabin]]**: [[Odelle Brack's Journal]], a riddle, six gifts, and **[[Santa Claws]]**, a lesser Dark Lord. Feather: **due west** |
+| Day 4 | **K9** | **Second [[Ward Stones|ward stone]].** A different four measures. Long rest. **Second shared dream**: [[Morgana]] fighting a blonde woman |
+
+*(Days after the first are approximate: each move or long rest is an 8-hour turn.)*
 
 ## Session 17 — The First Squares (December 2, 2026)
 
@@ -154,6 +161,8 @@ A black tree [[Úlfr Kveld|Úlfr]] felled at N11 was **hollow**, its trunk **fil
 
 The party's first night inside, at the N11 ward stone, everyone dreamed the same thing: **a small girl trapped in vines**, **petrified people caught in vines**, and **someone with red eyes and black hair**, one figure corrupting and another afraid. The trees in the dream looked like **the black trees.** Are there **people inside the petrified trees**? Unknown.
 
+*(From Tommy's video, reviewed after Session 18.)* The girl **wakes coiled in pale thorned vines**, which crack apart like stone when she moves. Beside her are **people turned to grey stone, mid-scream**, wound in dark vines. **A red eye with a slit pupil opens in the dark**, framed by black hair, and she **runs** through a forest of giant twisted thorns. She is small, with pale braids, round glasses, and **a white hood.**
+
 ### The Cult's Story of the Curse
 
 A dying **[[Penitents of the Morning Star|Penitent of the Morning Star]]**, cut from a spider's cocoon in M10: ***"This forest belongs to the Dark Lords anyway."*** He called it ***"the glory of the curse,"*** said ***"the glory of this forest will return,"*** and ***"It was beautiful till those witches stepped in."*** By the cult's account, **the curse was the Dark Lords' work, and the witches ended it.** *(Compare Session 7: nobody knew what stopped the curse.)*
@@ -166,3 +175,46 @@ His **[[Penitent's Journal|journal]]** describes ***"the place where she fell"**
 
 **Phase spiders and spider swarms** in the black-tree stretch of M10, thick with webs. They cocoon prey and digest it alive.
 
+
+## Session 18 — The Coven's Road (December 23, 2026)
+
+See [[Session 18 Recap — Speak What Was]].
+
+### The Stones Are a Song
+
+The carvings around each **[[Ward Stones|ward stone]]** are **a musical staff curled into a circle**: five rings for five lines, four quadrants for four measures, sixteen whole notes. Played on [[Úlfr Kveld|Úlfr]]'s horn, the notes **light up** and **harmonize with the stone's hum**, and the stone's protection **swells** while the music lasts. Each stone holds **a different fragment.** Two fragments played together make the stones **answer each other** across the forest. The song is **incomplete**, and [[Asha Nyvani Korré|Asha]] sensed that the last piece **won't come from a stone.** She has also **heard part of it before**, as a child. Details on [[Ward Stones#The Song]].
+
+### A Spiral
+
+**[[Odelle Brack's Journal]]**, found in a cabin loft: the stones lie ***"curling toward the center like a snail,"*** at least **five** of them, and this is ***"the coven's road."*** The party now has two points on it: **N11**, the southernmost, and **K9**, northwest of it.
+
+> *"Sleep only beside them... The forest wants tired minds."*
+
+### Winter in L9
+
+Square **L9** is under **snow**, around **[[The Winter Cabin]].** The blizzard that sealed the party inside was **unnatural**, a cyclone centered on the house. Inside they were held in their chairs until each **spoke a secret**, were given **six gifts**, and found in them five **ornaments picturing what looks like the birth of the curse**: a winged being with **purple and green eyes**, **seven eyes**, **two children**, a woman with **a red orb**, a **diamond sigil** spreading through the trees. The story has an order the party hasn't worked out. See [[The Winter Cabin#The Ornaments]].
+
+### A Dark Lord in the Cellar
+
+Hanging the ornaments released **[[Santa Claws]]**, a **lesser [[Darklords|Dark Lord]]** whom **the witches had imprisoned** under the cabin. His thoughts, by Detect Thoughts: ***"I can feel her presence growing. I will kill these witches for how they imprisoned her."*** The party killed him. The earth **dragged his body down**, to be reborn.
+
+That makes two servants of the Dark Lords found in the forest (after the Penitent of Session 17), and two who speak of an imprisoned **"her."**
+
+### Something Is Testing Them
+
+By the party's own reckoning afterward, **the cabin wasn't the demon's trap.** Some **other force** raised the storm, set the riddle, and wanted them to see the ornaments and deal with what was in the cellar. *"It's watching to see if you are capable."* Who or what is unknown.
+
+### The Second Dream
+
+At the K9 stone the party shared a second dream: **a blonde woman in white fighting a woman in black with covered eyes**, in the rain. [[Harlan “Red” Reed|Red]]'s natural 20 on History placed the second woman: **[[Morgana]]**, whose eyeless body they found in Session 9. The table suspects the blonde woman is her childhood friend **[[Yssa]].** *(Not confirmed.)*
+
+![[Session 18 dream stills.jpg]]
+
+*(From Tommy's video.)* The blonde woman fights **wound in black thorned vines, with a chain at her throat**, in a witch's hat set with **red orbs**, her eyes **red.** Morgana is **run through by thorned vines**, and then one orb is **cut from the hat.** It falls and **melts.** The vines drop off the blonde woman, the hat crumbles, and she wakes in daylight, **clear-eyed**, on a pale barren plain, to find Morgana dead with **four thorned stakes** through her. So the curse's vines can **hold a person and make her fight**, and the orbs had something to do with it. *(That last is a reading of the video, not something Tommy said.)*
+
+### Where the Theories Stand
+
+- **The witches fought the Dark Lords' servants** and imprisoned at least one, and perhaps "her."
+- **The demons may not have caused the curse**, but they are **aligned with the vines** and are all through the forest now.
+- **The woman with the orbs** is at the center of it.
+- Or it was **a witch battle**: the coven split, and witches fought each other.

@@ -95,6 +95,15 @@ A **[[Penitent's Journal]]** found in the [[White Forest]] explains why [[Ostrel
 
 That fits what she told the party: ***"In the forest, music has a lot of power."*** It also fits her own Singing Season, when her song held the curse's vines back from [[Wickthorn]]. Whether she knows the song, and whether that is what she ***"dare not say,"*** is unknown. See [[Session 17 Recap — The Right Song]].
 
+## Session 18 — Her Advice Pays Off (December 23, 2026)
+
+- ***"Music has a lot of power."*** [[Úlfr Kveld|Úlfr]] took her at her word and went back to the first [[Ward Stones|ward stone]]. The carvings around it are **written music**, four measures per stone, and playing them makes the stone's protection swell. See [[Ward Stones#The Song]].
+- ***"Follow the keys."*** Still not pinned down. The stones lie along a spiral, ***"the coven's road,"*** each with its piece of the song. That may be what she meant. *(Not established.)*
+- **Her likeness on a tree.** In [[The Winter Cabin]], [[Asha Nyvani Korré|Asha]]'s gift was **an angel for the top of the tree**, and it looked **very much like Valkyria.** Why a cabin deep in a forest she says she has never entered should hold her image is unknown.
+- **Her feather** pointed due west from the cabin to the second stone, at K9.
+
+See [[Session 18 Recap — Speak What Was]].
+
 ## Related
 
 - [[Wickthorn]] — the village she protects

@@ -211,3 +211,23 @@ Ysmene gave her a quiet hug. *(The girl's name was heard as "Santa"; unconfirmed
 **Radiant fire.** See [[Session 17 Recap — The Right Song]].
 
 Drolta went first in the spider fight (initiative **20**). She conjured her pact weapon, cut a swarm off Red's lion with **Hexblade's Curse** (*"missing the target but hitting the smaller targets"*), and spent a **Luck point** to hit the second phase spider. When it **bit her for 22**, **a radiant flame burst out of her** and **burned the spider to a crisp** with its jaws still in her. She ended the fight on **16 of 38.**
+
+### Session 18
+**"She asks too much of me."** See [[Session 18 Recap — Speak What Was]].
+
+**The journal.** In the loft of [[The Winter Cabin]], Drolta's Investigation (**18**, once Yemko's dice came unstuck) turned up **[[Odelle Brack's Journal]]**: the ward stones spiral inward along *"the coven's road,"* and *"sleep only beside them."* She brought it down to the others.
+
+**Her secret.** Held in her chair, and unsure what she had left that the party didn't already know, she told them about the girl:
+
+- The five-year-old who let the vampires in was the daughter of **a woman Drolta really loved.**
+- That night Drolta sent up a prayer to **[[Nephthys]]**, but she was **angry**, and **the weight of the Crimson Mantle was too heavy.** ***"She asks too much of me."***
+- She thinks **her resentment of Nephthys** kept her from saving the girl and the others before it was too late.
+- **The mother will never forgive her.** That, she said, is the real reason she stayed away from the [[Temple of Nephthys|temple]]. *(as heard)*
+
+*(The girl's name was heard here as **"Tenna."** Session 14's recording had "Santa." Neither is confirmed.)* It echoes the doubt in her backstory, whether *"the Phoenix Queen chose the right warrior."*
+
+**Her gift:** *"For the one who has walked through darkness and still seeks the light."* She reached for the *burden* gift first and got a bang on the window for it. Her ornament: a pale winged figure bound in thorns, ringed by **seven eyes**, weeping purple and green over **two children.** *"Does seven mean anything?"* See [[The Winter Cabin#The Ornaments]].
+
+**[[Santa Claws]].** First in initiative (18), she tried to talk him down: *"Krampus is supposed to punish naughty children. We've been very good."* Then a **Chromatic Orb** of fire for **15**, which hurt him more than it should have. His *Better Not Cry* left her **frightened for the rest of the fight.** She couldn't close with her pact weapon, a **Luck point** didn't break it, and her **Sacred Flames** kept getting saved against. She put a d6 of **Healing Light** into Úlfr.
+
+**The resemblance.** Over the body, Drolta, who was under the shrine in Session 16, saw **[[Asmodeus]]** in some of its features. That let Aren place it as **a lesser Dark Lord.**

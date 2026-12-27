@@ -58,6 +58,12 @@ His **[[Penitent's Journal]]**, written *"for the Master,"* describes **the plac
 
 He may be the **hooded figure** a white tree saw heading northwest from the N11 ward stone. See [[Session 17 Recap — The Right Song]].
 
+### Session 18 — They Aren't the Only Ones (December 23, 2026)
+
+Two squares on, the party freed and killed **[[Santa Claws]]**, a lesser [[Darklords|Dark Lord]] the witches had imprisoned. He too wanted an imprisoned **"her"** avenged, and felt ***"her presence growing."*** The Penitent's ***"It was beautiful till those witches stepped in"*** and the demon's ***"I will kill these witches for how they imprisoned her"*** tell the same story from the same side: **the witches locked something away, and the Dark Lords' servants want it out.**
+
+The cult still has **no song.** The party now has **two fragments of one**, read off the [[Ward Stones|ward stones]]. See [[Session 18 Recap — Speak What Was]].
+
 ## Related
 
 - [[Darklords]] — the Morning Star and his fallen angels

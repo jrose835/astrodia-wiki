@@ -193,3 +193,24 @@ When the party reached burning **[[Wickthorn]]**, Aren and [[Harlan “Red” Re
 Aren wanted the spiders of M10 **dead**, and was *"truly, truly contemplating starting a forest fire"* until Red talked her down. She went toe to toe with a **phase spider** (**20 damage** in one turn: 11 piercing, 9 poison) and fought with **Guiding Bolt** (two misses, one off her Heroic Inspiration) and **Sacred Flame** (**8** and **15 radiant**). Úlfr's **Healing Word** brought her back up. *(Her **max HP**, stuck at 20 since the vampire fight, was corrected to **38.**)*
 
 **The Penitent.** She cast **Cure Wounds** on the man cut from the cocoon, and he **recoiled from her divine magic**: *"You're a servant of the Agents, aren't you?"* She heard him out with her mace raised. He said he was the **Morning Star's penitent** and called the curse **glory**. Then she **smacked him across the face, non-lethally.** He jumped into the burning tree. When Asha's Flaming Sphere set that tree alight, Aren pointed out: *"Look, I already suggested arson and somebody shot me down."*
+
+### Session 18
+**"Before I served Pluto, I was once a soldier in a long war."** See [[Session 18 Recap — Speak What Was]].
+
+**The row-9 theory.** Aren remembered that the feather's first reading, back at P9, had a **faint glow due west** as well as the strong one. So there had to be a stone somewhere along row 9. The party went northwest to L9 on that reasoning, and when the feather later pointed due west to **K9**, the table called it *"Aren's theory, borne out."* Before that, she and Red **foraged a day and a half of food** at N11.
+
+**In [[The Winter Cabin]]** she was nearest the door when it slammed, and was the one who saw the flurry turn into a storm: *"it might not be natural."* Her **pendant** found no undead in the house *(other than the usual)*. Her **Religion** on the lit tree: bringing a tree indoors is a ritual in some traditions, and she doesn't know which.
+
+**The table.** The riddle carved itself into the wood **in front of her**, and she read it out. After a few of the others' confessions had failed, she sighed and gave hers:
+
+> ***"Before I served [[Pluto]], I was once a soldier in a long war."***
+
+She was **the first one freed.** *("Whoa, I didn't know that." "For whom?")* She hasn't said for whom. It sits alongside her backstory as a refugee who wandered the [[Endymion Empire]] before she found her faith.
+
+**Her gift:** *"For the one who carries a burden they cannot put down."* Drolta tried it first and got a warning bang on the window. Aren's ornament showed **a bat-winged thing and a wolf** around **a diamond sigil**, in fire. See [[The Winter Cabin#The Ornaments]].
+
+**[[Santa Claws]].** She tried words first (*"What witches are you talking about?"*) and spent that turn healing Red so as not to say it and then hit him. Once Leif had read the demon's mind, she didn't hold back: **Guiding Bolt**, **Sacred Flame** (13 radiant, which bloodied him), and a **Spiritual Weapon** dropped in his path as he fled, for **a critical 16.** Radiant damage hurt him more than it should.
+
+**The body.** Her Religion made sense of it twice. First, with Drolta's eye for the resemblance to [[Asmodeus]]: this was **a much lower Dark Lord**, *"a demon, basically."* Then, when the earth dragged the corpse under: Dark Lords' bodies are **taken back to hell to be reborn**, unless the body is **sanctified** by a holy ritual. ***"I need to remember to sanctify bodies."***
+
+**The cellar.** Hers was the Intelligence check that worked out the storm **wasn't the demon's**, and that something had been testing them. *"Somebody or something is messing with us, guys."* *(Attribution from the recording; it may have been a group check.)*

@@ -245,3 +245,7 @@ Afterward a villager called the cloud *"a miracle,"* and one of the party said t
 The chalice wasn't used this session. When the party wondered whether they could copy Asmodeus's compass with it, nobody could see how that would help.
 
 **Repossession clock:** **five days**, confirmed by Tommy as the party entered the [[White Forest]] (Session 16). The Academy **cannot scry whoever is carrying it**, and the table hopes the repo man won't follow them into the forest: *"Good luck finding us in here, Repo Man."*
+
+### Sessions 17 and 18 — In the Forest
+
+The chalice went unused through the party's first days in the [[White Forest]]. Tommy counted the **repossession clock** in hours once they were inside: **120** on entering, **103** at the first ward stone, **93** at the start of Session 18. He gave no number after that. Six more 8-hour turns, a scouting hour and a short rest put it at **roughly 43 hours** by the end of Session 18 *(recap arithmetic, not Tommy's count)*. The party still has no plan for the repo man. *"We got bigger problems here."* See [[Session 18 Recap — Speak What Was]].

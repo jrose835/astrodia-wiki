@@ -59,6 +59,8 @@ In the last room: **[[Morgana]]'s body** — dead about twenty years, but with f
 
 *(How the ghouls got into a barred basement, and what wounded one of them, are unresolved. Aren re-barred the door on the way out.)*
 
+*(Session 18: a shared dream in the [[White Forest]] showed Morgana, **her eyes covered**, fighting **a blonde woman**, and dying on a rock in the open with thorned stakes through her. The party recognized her by the mask on this body. How she came from there to this basement is the old rumor: the vines carried her home. See [[Morgana#Session 18 — Her Last Fight, Seen (December 23, 2026)]].)*
+
 ## Related
 
 - [[Morgana]] — its builder and occupant

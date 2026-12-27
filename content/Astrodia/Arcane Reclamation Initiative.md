@@ -41,6 +41,10 @@ Tobin's Oracle assignment came back: ***"Oracle's power being used to control co
 
 Tommy confirmed **five days** left on the repossession clock as [[The Fallen]] entered the [[White Forest]]. The table reckons the forest is a good place to be when it runs out. Separately, the [[S.A.T.O.]] learned that the **Academy's watchtowers** along the forest watch for **the curse's return** and report to **the main campuses**. See [[Session 16 Recap — We Are the Key]].
 
+## Sessions 17 and 18 — Counting Hours (December 2 and 23, 2026)
+
+Inside the [[White Forest]] Tommy tracks the clock in **hours**: **120** on entering at midnight, **93** at the start of Session 18. Running out only means the deadline the party knows about has passed, and nothing gets in or out of the forest quickly. By the end of Session 18 it stands at **roughly 43 hours** *(estimated from the 8-hour turns; Tommy gave no count)*. The party had meant to plan for the repo man and didn't: the forest kept them busy. See [[Session 18 Recap — Speak What Was]].
+
 ## Connections
 
 - [[The Academy of Arcane Arts]] — the program's parent institution.

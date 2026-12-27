@@ -91,6 +91,31 @@ The party confirmed she meant Morgana, and told them she was dead.
 
 Either Morgana's association with the guild spans **both** women — which would make her much older, or the relationship much longer, than assumed — or the distinction between Verre and Rellyona doesn't mean what the party thinks it means. See [[Madame Verre]].
 
+## Session 18 — Her Last Fight, Seen (December 23, 2026)
+
+Sleeping beside the second **[[Ward Stones|ward stone]]** in the [[White Forest]] (square K9), [[The Fallen]] shared a dream, shown as a silent video: two women fighting in the rain. One was **blonde**, in white. The other, in black, had **a covering over her eyes.**
+
+[[Harlan “Red” Reed|Red]]'s natural 20 on History held on to that detail, and Tommy steered the table to where they'd seen it: the body in the basement of [[Morgana's Tower]], with **a mask over its eyes.** **The woman in black was Morgana.** The *"prolonged magical battle"* [[Aren Greycloak|Aren]] read off her corpse in Session 9 is, it seems, the one in the dream. *("We really just saw her die in the dream.")*
+
+![[Session 18 dream stills.jpg]]
+
+**What the dream shows** *(from Tommy's video)*:
+
+- **How she looked.** A black dress with a feathered collar edged in gold, gold earrings, long dark hair. When the fight begins, **a helm covers her eyes.**
+- **Whom she fought.** A blonde woman in white, in a wide witch's hat set with **red orbs**, wound in **black thorned vines** with **a chain at her throat**, and a great white beast beside her.
+- **How it went.** Her helm breaks, leaving **a cracked white mask** across her eyes, and then her bare face. She is **run through by thorned vines from every side.** After that, a slash of purple light **cuts one red orb from the blonde woman's hat.** The orb falls and **melts**, and the vines drop off the blonde woman.
+- **How she died.** On a rock in an open, barren plain, with **four thorned stakes** through her body. The blonde woman wakes in daylight, clear-eyed, walks over, and finds her.
+
+**What it changes:**
+
+- **She died fighting another witch**, as far as the dream shows. The table went straight to her journal and **[[Yssa]]**, the friend who stayed. *("And they were roommates.")* **Tommy didn't confirm it.**
+- **Her last strike may have been the point.** Read from the video, the blonde woman fights chained, bound and red-eyed, and comes back to herself once the orb melts. If that is right, and if she is Yssa, then Morgana found her friend caught in the curse and died breaking its hold on her. *(A reading of the video. Not said at the table, not confirmed.)*
+- **Her eyes.** The dream never shows them taken. It shows a helm, a cracked mask, then her bare face. The party found empty sockets, gouged before death, under a mask. Either the dream leaves that out or it happened at another time. Still open.
+- **How she got home.** She dies out in the open. Freedale's old rumor has the vines carrying her body back to her tower.
+- *(Not raised at the table: Asha's Session 9 scrying showed her mother bound beside **a woman in white with long blonde hair.**)*
+
+Earlier the same session, a lesser Dark Lord the party freed from a cellar took them for agents of ***"those witches"*** who had imprisoned him and "her." So the forest's witches **fought the Dark Lords' servants**, and at least one witch, Morgana, **died fighting another woman.** How those fit together is open. See [[Session 18 Recap — Speak What Was#The Second Dream]].
+
 ## Significance
 
 Morgana is the first known individual to have **deliberately gone into the [[White Forest]] to confront the curse** — a lead on both the curse's nature and what became of those who tried to stop it.
@@ -101,7 +126,7 @@ Her legacy is also unexpectedly practical. She left [[The Fallen]] a **working s
 
 ## Open Questions
 
-1. **Who gouged out her eyes?** Taken **before death**, and her corpse shows a prolonged **magical battle**. Something in that forest takes eyes.
+1. **Who gouged out her eyes?** Taken **before death**, and her corpse shows a prolonged **magical battle**. Something in that forest takes eyes. *(Session 18: a shared dream showed her, eyes covered, fighting **a blonde woman.** The table suspects [[Yssa]]. Unconfirmed.)*
 2. **The one "who fell before anyone else ever fell"** — the forest is supposed to remember them. Party speculation ties this to [[The Seeker of the Sinful Spoils]] (the winged, taloned woman of [[Asha Nyvani Korré|Asha]]'s dreams), but **nothing in Morgana's papers names her** — this is theory, not canon. See [[Dia]].
 3. **[[Verelda]] holds a copy of Morgana's research** — *"I've sent what I know to Verelda, in case my instruments say more than I do."* She is at the [[Biblioplex]], reachable, and **does not know Morgana is dead.**
 4. **[[Yssa]] and the coven** — Morgana couldn't say whether any of them survived the whitening.
@@ -121,7 +146,9 @@ Her legacy is also unexpectedly practical. She left [[The Fallen]] a **working s
 - [[Biblioplex]] — its watchmen descend from her and Verelda's guardian work
 - [[Aren Greycloak]] — detected the undead beneath the tower, and spoke her last rites
 - [[The Fallen]] — broke into the tower at the close of Session 8; cleared it and found her in Session 9
+- [[Ward Stones]] — the party dreamed her death beside the K9 stone
+- [[Session 18 Recap — Speak What Was]]
 
 ## First Appeared
 
-Session 8 (July 22, 2026) — named by Freedale's tavern-keeper; the party entered her tower the same session. Her **journal and letters were recovered, and her body found, in Session 9 (July 29, 2026)**. *(Never met alive; confirmed dead ~two decades.)*
+Session 8 (July 22, 2026) — named by Freedale's tavern-keeper; the party entered her tower the same session. Her **journal and letters were recovered, and her body found, in Session 9 (July 29, 2026)**. *(Never met alive; confirmed dead ~two decades. **Seen in a shared dream in Session 18**, December 23, 2026.)*

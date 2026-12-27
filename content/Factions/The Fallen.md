@@ -87,6 +87,26 @@ See [[Session 16 Recap — We Are the Key]].
 - **The repossession clock is five days** (confirmed). The forest may be the safest place to be when it runs out.
 - **The whole party is together again.** Aren and Red rejoined after Wickthorn, and Howl is back with Leif.
 
+### As of Session 18 (December 23, 2026)
+
+See [[Session 17 Recap — The Right Song]] and [[Session 18 Recap — Speak What Was]].
+
+- **Where they are:** square **K9** of the [[White Forest]], beside the **second [[Ward Stones|ward stone]]**, about four days in. Route so far: P9, O10, N11, M10, back to N11, M10 again, L9, K9.
+- **The song.** The carvings at each ward stone are **sheet music**, four measures a stone. They have **two fragments** (N11 and K9), written down and playable on Úlfr's horn. The whole song is what the [[Penitent's Journal]] says opens **the wall of thorns.** The stones run in a spiral, **"the coven's road,"** per [[Odelle Brack's Journal]].
+- **They told each other the truth.** A cabin in L9 held them in their chairs until each **spoke a secret**:
+  - **[[Aren Greycloak|Aren]]** was **a soldier in a long war** before she served Pluto.
+  - **[[Harlan “Red” Reed|Red]]**'s village **hides itself**, and he once saved a university man it meant to kill.
+  - **[[Asha Nyvani Korré|Asha]]** **foresaw** her mother's disappearance and didn't warn her.
+  - **[[Úlfr Kveld|Úlfr]]**'s notebook was **his adopted brother's.** He hated him, and he stole it.
+  - **[[Drolta Amara Tzuentes|Drolta]]** believes her **resentment of [[Nephthys]]** kept her from saving the girl who let the vampires in.
+  - **[[Leif Kalanchoe|Leif]]** said something too. *(Emily was out. To be decided.)*
+- **Five ornaments** from the cabin's gifts picture what looks like **the birth of the curse.** They were **left on the tree.** See [[The Winter Cabin#The Ornaments]].
+- **They killed a lesser Dark Lord**, **[[Santa Claws]]**, whom the witches had imprisoned in the cabin's cellar. His body was dragged underground to be reborn. Lesson: **sanctify the bodies.**
+- **Something is testing them.** The cabin's storm and riddle weren't the demon's doing.
+- **They dreamed [[Morgana]]'s last fight**, against a blonde woman the table suspects is **[[Yssa]].** In the dream the blonde woman fights chained and bound in thorns, and wakes clear-eyed once Morgana cuts a red orb from her hat. Morgana dies doing it.
+- **New gear:** a **[[Bag of Holding]]** (empty), in the shared inventory.
+- **Food:** about five days. **The repossession clock:** roughly **43 hours** *(estimated; Tommy last gave 93 at the start of the session)*. Still no plan for the repo man.
+
 ## First Appeared
 
 Session 6 (May 31, 2026) — name chosen in the [[Lathen]] safehouse.

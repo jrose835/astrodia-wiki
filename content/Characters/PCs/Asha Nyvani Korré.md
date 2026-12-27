@@ -176,3 +176,28 @@ Asmodeus took it as proof they knew more than they did, and cleared the room. Th
 The party said its goal out loud: **find Asha's mother**, who may shed light on the artifacts and the forest. Asha (Investigation **+7**) did much of the **scouting**, and her first scout found *something* to the southwest, where the first **[[Ward Stones|ward stone]]** turned out to be. When Red asked a white tree about **her mother, or any maternal figure**, it said **a hooded figure** had passed by *"not too long ago,"* heading **northwest.** Who it was is unknown.
 
 Her **Portent** that morning: **11 and 5.** In the spider fight she landed a two-die **Fire Bolt**, called out her hawk **Astra**, and dropped a **Flaming Sphere** into the swarm's tree. The swarm burned, and so did the tree.
+
+### Session 18
+**"I saw it before it happened."** See [[Session 18 Recap — Speak What Was]].
+
+**She has heard the song before.** While [[Úlfr Kveld|Úlfr]] played the N11 [[Ward Stones|ward stone]]'s notes on his horn, Asha put her hands on the rock. Her **Arcana**: the stone's magic is **abjuration**, and it **swells while the song plays.** The rest of the song is at other stones, and **something that isn't a stone** is needed to tie it together. Then Tommy gave her one more thing, *"because it's you"*: **she remembers this melody** from when she was young.
+
+> *"Probably my mom would know."*
+
+She asked whether the stronger protection also reaches **further**, so that Úlfr could play it in a fight. Untested. At the second stone, K9, she felt the same swell, greater, *"as if another piece has been collected."*
+
+**Scouting and weather.** Through her hawk **Astra** (Investigation 14) she reported L9 as *"more white than usual."* It was snow. Locked in [[The Winter Cabin]], she read the blizzard with a **natural 20** on Nature: **not natural**, a cyclone centered on the house.
+
+**Her secret.** Her first tries didn't count, because the party already knew she'd been expelled and had sneaked into the White Forest. Then:
+
+> ***"I told y'all that my mother's disappearance came without warning. But that was a lie. I saw it before it happened. And I didn't warn her, and now I feel guilty, because she's gone. But I don't actually know who took her."***
+
+Her mother's note read *"I told you the truth would cost you."* Asha now says she **saw it coming** and gave no warning.
+
+**Her gift:** *"For the one who seeks answers in places others fear to look."* Nobody doubted it was hers. Inside was **an angel for the top of the tree**, which looks a good deal like **[[Valkyria]].** Her **Mage Hand** set it there, and the cellar opened.
+
+**[[Santa Claws]].** She asked him how long he'd been stuck and whether the gifts were his. Her **Detect Thoughts** bounced off, since Leif's had warned him. Her **Portent** was **9 and 6**, and the 6 was the turn of the fight: the demon rolled a **19** to tear out of Red's Entangle, and **she made it a 6**, calling out the weak vine so Úlfr could block it. Two Fire Bolts, one hit.
+
+**The sack.** Her Arcana (13) identified the demon's sack as a **[[Bag of Holding]].**
+
+**The dream.** When the second shared dream turned out to show **[[Morgana]]** fighting a blonde woman, Asha was the one still wearing the **[[Guardian Command Amulet|amulet]]** from the dead witch's pocket.

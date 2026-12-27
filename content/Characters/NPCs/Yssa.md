@@ -18,10 +18,33 @@ The journal closes on her: *"I hope she remembers me kindly. I hope there's a sh
 - **She is the emotional center of Morgana's decision to go.** Morgana watched the forest through her scrying font for a decade largely because Yssa was in it, and her guilt over leaving — *"tired of being the one who left"* — is what finally drove her out the door and to her death.
 - **The party believed her name was the guardian's password.** *"The guardian answers only to its charm"* had [[Úlfr Kveld|Úlfr]] convinced the word was **"Yssa."** The theory was never tested — the party found the guardian's [[Guardian Command Amulet|command amulet]] on Morgana's body instead, and the "charm" turned out to be a physical object. The guess may still matter elsewhere.
 
+## Session 18 — The Blonde Woman? (December 23, 2026)
+
+In the [[White Forest]], [[The Fallen]] shared a dream in which **[[Morgana]] fought a blonde woman** and died. Once the table had placed Morgana, someone read back her journal: a childhood friend who stayed in the forest, *"girls together."* *("Oh, shit.")*
+
+**The table suspects the blonde woman is Yssa. Tommy did not confirm it.** Nothing in the dream names her, and **her hair color has never been established** from any other source.
+
+![[Session 18 dream stills.jpg]]
+
+**The blonde woman, as the dream shows her** *(from Tommy's video)*:
+
+- **All in white**, with very long curling blonde hair and a wide white witch's hat.
+- The hat is set with **red orbs**, each marked with a pale glyph.
+- She is **wound in black thorned vines**, with **a heavy chain at her throat.** A huge white, bone-plated beast fights beside her.
+- During the fight **her eyes are red.**
+- When one orb is cut from the hat and **melts**, she collapses, **the vines fall off her**, and the hat crumbles.
+- She wakes in daylight with **clear blue eyes**, finds Morgana's body run through with thorned stakes, and **closes her hand into a fist.**
+
+**If she is Yssa** *(a reading of the video, not established)*: she was not herself in that fight. Something had hold of her through the vines, the chain and the orbs, and Morgana's last strike broke it. Morgana went into the forest out of guilt for leaving her and died freeing her. And **Yssa lived**, at least past that day, some twenty years ago.
+
+See [[Session 18 Recap — Speak What Was#The Second Dream]].
+
 ## Open Questions
 
-- **Did she survive the whitening?** Morgana couldn't say, and Morgana was watching the forest daily for ten years.
-- **Is she connected to the bound woman in white** seen in [[Asha Nyvani Korré|Asha]]'s scrying vision, tied to a tree in the White Forest alongside Asha's mother? **Nothing establishes this** — the vision gives only "all in white, long blonde hair." Pure speculation at this stage.
+- **Did she survive the whitening?** Morgana couldn't say, and Morgana was watching the forest daily for ten years. *(If she is the blonde woman of the Session 18 dream, she outlived Morgana.)*
+- **Is she the blonde woman who fought Morgana** in the party's Session 18 dream? Suspected at the table, unconfirmed.
+- **Is she connected to the bound woman in white** seen in [[Asha Nyvani Korré|Asha]]'s scrying vision, tied to a tree in the White Forest alongside Asha's mother? **Nothing establishes this** — the vision gives only "all in white, long blonde hair." Pure speculation at this stage. *(Session 18 adds a blonde woman in a dream who is also **all in white**, and also **bound**: in thorned vines and a chain. Nobody at the table linked the two.)*
+- **What were the red orbs on her hat**, and who put the chain on her? Is she the thorn-crowned woman holding a red orb in [[The Winter Cabin#The Ornaments|the cabin's ornaments]]?
 - **What became of the coven** as a whole.
 
 ## Related
@@ -31,6 +54,8 @@ The journal closes on her: *"I hope she remembers me kindly. I hope there's a sh
 - [[Freedale]] — the nearest town, in the days before it would have recognized the place
 - [[Verelda]] · [[Dia]] — the other names in Morgana's papers
 - [[Morgana's Tower]] — where the journal was found
+- [[Odelle Brack]] — another name tied to the coven's road
+- [[Session 18 Recap — Speak What Was]]
 
 ## First Appeared
 

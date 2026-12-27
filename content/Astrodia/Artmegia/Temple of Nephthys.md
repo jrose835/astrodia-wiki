@@ -39,7 +39,9 @@ The journal from the vault answered it. **A five-year-old girl**, the daughter o
 
 > *"Of course you can. Come on in."*
 
-**The girl died in the attack.** *(Her name was heard as "Santa"; unconfirmed.)*
+**The girl died in the attack.** *(Her name was heard as "Santa" in Session 14 and as "Tenna" in Session 18; unconfirmed.)*
+
+**What Drolta added (Session 18).** Made to give up a secret in [[The Winter Cabin]], [[Drolta Amara Tzuentes|Drolta]] told the party that the girl's **mother is a woman she really loved.** That night she prayed to [[Nephthys]] in anger, under *"the weight of the Crimson Mantle,"* and she believes **her resentment of the goddess** kept her from saving the girl and the others in time. ***"She asks too much of me."*** The mother, she said, **will never forgive her**, and that is why she stayed away from the temple. See [[Session 18 Recap — Speak What Was#Speak What Was]].
 
 ## People
 

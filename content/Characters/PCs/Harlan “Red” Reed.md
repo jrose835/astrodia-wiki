@@ -181,3 +181,17 @@ In [[Wickthorn]] he spent the day **healing with his druid magic** and tradition
 - **The vines.** His idea, and a Perception **20**: he hauled on the vines inside the felled tree, and the ground shifted **northwest**, every time. Úlfr gave him a Bardic Inspiration: *"Go forth."*
 - **The spiders.** As a **lion** he bit a phase spider twice with pack tactics, got **engulfed by a swarm**, roared, and rolled in the dirt until Drolta and Úlfr scraped it off. He talked Aren out of burning the forest. Then he **grabbed the cocoon** out of the burning tree and tore it open.
 - **The Penitent.** Asked if he was behind the petrified trees, the man said he hadn't been there *"to witness the glory of the curse."* *"Sounds like a yes."* Red wanted to eat him. Afterward Red put the fire out with **Create Water.**
+
+### Session 18
+**"I just got him drunk and put him on the back of a bear."** See [[Session 18 Recap — Speak What Was]].
+
+- **The stone.** His **Guidance** went into Úlfr's first run at the N11 ward stone's music. While that went on, he and Aren **foraged a day and a half of food.**
+- **The cabin.** He offered to knock as a talking tiger (*"Is your name now Tony?"*) before the party sent Howl to the window instead.
+- **His secret.** His first try, that he once drank too much and wrecked his carriage, didn't count. The second did. Red, the party's open book, has **never said where he's from**:
+
+  > *"I never told y'all where I'm from, but we got a little village outside the forest, and we try real hard to keep it secret. One time, there was a guy from the university who was coming around poking around, and everybody was worried that he was gonna tell everyone where we're from. So they were gonna kill him, but instead I just got him drunk and put him on the back of a bear and sent him on his way. I don't know where he is."*
+
+  So [[Awen]] **hides itself**, enough that its people would kill to stay hidden, and Red wouldn't let them.
+- **His gift:** *"For the one who protects what they do not always understand."* Úlfr tried it first and got a bang on the window. Red's ornament: a thorn-crowned woman lifting **a red orb**, with figures reaching toward her. See [[The Winter Cabin#The Ornaments]].
+- **[[Santa Claws]].** The demon's chain hit him for 13. He answered with **Entangle**, which **held the thing for most of the fight**, and *"if you want to scrap, we'll scrap."* As a **lion** he bit it four times, even while frightened. At the end he padded to a window, dropped the lion, and cast **Starry Wisp**: he needed an 18 and rolled an **18.** **The killing blow.**
+- **The dream.** His **natural 20** on History kept hold of the detail that cracked it: one of the two women fighting had **a covering over her eyes.** That was **[[Morgana]].**

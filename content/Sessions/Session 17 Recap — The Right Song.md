@@ -87,7 +87,7 @@ Eight more hours, and mid-afternoon on the first day, they found it. *"It's not 
 - **Lines** running out from the stone in the **cardinal directions** (north, east, south, west), crossing all five circles.
 - **Smaller circles**, scattered among the rings. Some sit **on** a ring's line, and some sit **between** two rings.
 
-Red pictured tree rings with little circles in them. Nobody worked out what it means. *(Tommy described this one carefully and left it to the players to picture)*
+Red pictured tree rings with little circles in them. Nobody worked out what it means. *(Tommy described this one carefully and left it to the players to picture)* *(Solved in Session 18: the rings are **a musical staff** and the small circles are **notes.** See [[Session 18 Recap — Speak What Was#The Staff at N11]].)*
 
 Someone else checked **the soil.** *"Wow, this is definitely dirt."*
 
@@ -124,6 +124,17 @@ That night **everyone had the same dream.** *(Tommy played it as a video on his 
 - **Someone with red eyes and black hair.**
 
 One of the figures seemed to be **the one corrupting things.** Another looked **frightened.** Nobody saw any obvious magic. Tommy gave one detail without a roll: **the trees in the dream look like the black trees** that make up so much of the forest now.
+
+*(Filled in from Tommy's video, reviewed after Session 18.)* In order:
+
+- **A small girl wakes up.** Pale hair in two long braids, round gold-rimmed glasses, a white hood with a gold circlet and a blue stone, a satchel and a staff.
+- She is lying **coiled in pale thorned vines** on dark ground, with darker thorns all around. When she moves, the pale vines **crack apart like stone**, and she stands.
+- Beside her is **a person turned to grey stone**, wound in dark vines, hands raised to the face and mouth open **mid-scream.** Then a second, a hooded man, the same.
+- She clutches her hands to her chest. Seen from above she is tiny in a sea of tangled vines.
+- **A red eye opens in the dark**: a slit pupil, lashes like thorns, black hair around it.
+- **A red glint** flares behind her. She turns, cries out, and **runs**, a blue light in her hand, through a forest of giant twisted thorns.
+
+So the frightened one is the girl, and the red eye is what she runs from. Who either of them is hasn't been established.
 
 > *"I had the funniest dream. I haven't had a dream in a while."*
 > *"Honestly, I had the same dream."*
@@ -293,9 +304,9 @@ It was past midnight, so the feather was ready again. It flashed **back southeas
 3. **The Penitents went to Wickthorn for the song.** Their priest believed **[[Valkyria]]** would give it to them, which is why **[[Ostrel]]** needed her alive and singing. She has the song, or they think she does. Who is **"our priest"**, and is **"the Master"** [[Asmodeus]]?
 4. **The curse was "glory."** The Penitent called it *"the glory of the curse,"* said the forest **belongs to the Dark Lords**, and said ***"It was beautiful till those witches stepped in."*** The cult says the curse was the Dark Lords' and the witches ended it. *"The glory of this forest will return."*
 5. **The vines all point northwest.** They're **Freedale's** curse vines, grown up **inside** the hollow petrified trees from underground, as if from **a central point.** The ground beneath the black trees looks **burrowed.**
-6. **The shared dream.** A small girl in vines, petrified people in vines, someone with **red eyes and black hair**, one corrupting and one afraid. Are there **people inside the petrified trees**?
+6. **The shared dream.** A small girl in vines, petrified people in vines, someone with **red eyes and black hair**, one corrupting and one afraid. Are there **people inside the petrified trees**? *(A second shared dream followed in Session 18, at the K9 stone: [[Morgana]] fighting a blonde woman.)*
 7. **The hooded figure** the white tree saw heading northwest *"not too long ago."* Was it this Penitent, someone else, or Asha's mother? (The question that got this answer was about her mother.)
-8. **The ward stone's carvings.** Five evenly spaced rings, four cardinal lines, and small circles **on** and **between** the rings. It **hums a tone.** A puzzle for the players. *(Not raised at the table: five lines with marks on and between them is also how a **musical staff** works, and the forest wants **a song.**)*
+8. **The ward stone's carvings.** Five evenly spaced rings, four cardinal lines, and small circles **on** and **between** the rings. It **hums a tone.** A puzzle for the players. *(Not raised at the table: five lines with marks on and between them is also how a **musical staff** works, and the forest wants **a song.**)* *(Confirmed in Session 18, when Úlfr raised exactly that and went back to play it.)*
 9. **The witches made the ward stones**, per the tree, matching Valkyria and the Satyrs. N11 is the **southernmost.**
 10. **Drolta's radiant flame.** When the phase spider bit her, radiant fire burst out of her and killed it.
 11. **The repo clock: 93 hours.** No way in or out quickly, and the chalice hides its holder. The table wants a **plan for the repo man** next session, ideally a trap.

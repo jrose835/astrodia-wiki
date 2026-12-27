@@ -47,10 +47,22 @@ See [[Session 16 Recap — We Are the Key]].
 
 A dying **[[Penitents of the Morning Star|Penitent of the Morning Star]]** in the [[White Forest]] claimed the forest for them: ***"This forest belongs to the Dark Lords anyway."*** He called the curse ***"glory"***, said ***"the glory of this forest will return,"*** and blamed **the witches** for stopping it. This is the first claim that **the curse was the Dark Lords' doing.** It comes from a fanatic, and it is not confirmed. His [[Penitent's Journal|journal]] adds that the cult is seeking **"the place where she fell."** See [[Session 17 Recap — The Right Song]].
 
+## Session 18 — A Lesser One, and What Happens to the Body (December 23, 2026)
+
+In a cabin in the [[White Forest]], the party freed and killed **[[Santa Claws]]**, a winged, horned thing the forest's witches had **imprisoned in a cellar.** See [[Session 18 Recap — Speak What Was]].
+
+- **There are ranks.** [[Drolta Amara Tzuentes|Drolta]] saw [[Asmodeus]]'s features in the corpse, and [[Aren Greycloak|Aren]]'s Religion placed it: Asmodeus is **a very high Dark Lord**, and this was **a much lower one**, *"a demon, basically."* That matches the *host of nefarious beings* said to serve beneath the Morning Star.
+- **Mortals killed this one**, for now at least. *(Compare Asmodeus's claim in Session 16 that only a celestial may kill a celestial.)*
+- **They come back.** The earth opened, **arms reached up, and dragged the body down.** Aren: the bodies of Dark Lords are thought to be **taken back to hell to be reborn later.** A body that is **intact** and **not sanctified by a holy ritual** can be reclaimed. Radiant damage is not sanctification.
+- **This one was weak to fire and to radiant damage.** *(He was an ice demon. Whether that holds for others is unknown.)*
+- **He served a "her."** His surface thoughts: ***"I can feel her presence growing. I will kill these witches for how they imprisoned her."*** That is the second servant of the Dark Lords in the forest, after the Penitent, to speak of an imprisoned woman.
+- **The witches imprison them.** The cellar floor bore a sigil of magical imprisonment. See [[The Winter Cabin#The Cellar]].
+
 ## Related
 
 - [[Solemn Pantheon]] · [[Agents]] — the pantheon they rebelled against
 - [[Asmodeus]] — a Dark Lord met in Session 16
+- [[Santa Claws]] — a lesser Dark Lord, killed in Session 18
 - [[Penitents of the Morning Star]] — the Morning Star's cult
 - [[White Forest]] — claimed for the Dark Lords by a Penitent (Session 17)
 - [[Sanctuary in the Sky]] — the sanctuary they were cast from

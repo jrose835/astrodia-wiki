@@ -57,6 +57,10 @@ From her perch in the shrine above, Howl saw **[[Ostrel]] and his cultists** reg
 
 Howl flew **aerial scouting** for the party's forest squares, which Tommy folds into the hour-long scouting checks, and watched from treetop height in the spiders' square (M10). Leif's **new feat** lets him command her to **attack**: she went after a spider swarm for one slashing damage (*"What's the point?"*). Later she **pecked at the cocoon** holding the Penitent while Red tore at the webs. See [[Session 17 Recap — The Right Song]].
 
+## Session 18 — At the Window (December 23, 2026)
+
+*(Emily was out. Tommy ran Leif and Howl.)* When the party found a cabin with a lit fire and no footprints in square L9, they sent Howl to look before anyone knocked. *("See, if we kill Emily's owl, we can't be blamed.")* Tommy rolled her **Stealth** (+5). She reached the window unseen, and Leif looked through her eyes: **furnished, and nobody inside.** Tommy also said this session that the forest's hour-long **scouting** checks are really the party's **familiars flying up** for a bird's-eye view. See [[The Winter Cabin]] and [[Session 18 Recap — Speak What Was]].
+
 ## The Open Question
 
 Three separate threads now point at this owl:

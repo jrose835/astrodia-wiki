@@ -344,7 +344,7 @@ They stayed awake until daylight and slept after, which was **a long rest.** **M
 
 Nephthara and Ysmene had been listening to Asha's reading, and **Ysmene was crying.** When things calmed down, they asked for the journal, read it, and told Leif what they had realized.
 
-There was **a mason who worked at the temple.** She had **a young daughter**, and **the girl and Drolta were very close.** The girl **did not survive the attack.** She was the one who invited Nectaria in. **She was five years old.** *(Her name was heard as "Santa"; the recording doesn't make clear whether that's the girl's name or her mother's.)*
+There was **a mason who worked at the temple.** She had **a young daughter**, and **the girl and Drolta were very close.** The girl **did not survive the attack.** She was the one who invited Nectaria in. **She was five years old.** *(Her name was heard as "Santa"; the recording doesn't make clear whether that's the girl's name or her mother's.)* *(Session 18: Drolta named the girl aloud, heard that time as **"Tenna."**)*
 
 ### Drolta Wakes
 

@@ -74,9 +74,14 @@ The fire went out and **Valkyria's chains broke.** *("He's a chill dude. I'm a f
 
 A Penitent who died in the [[White Forest]] kept a **[[Penitent's Journal|journal]]** addressed ***"For the Master,"*** about **the place where "she" fell** and **a wall of thorns** that opens **to the right song.** Ostrel calls Asmodeus master, so it may be addressed to him. *(Not established.)* If so, the thing he is ***"searching for"***, whose whereabouts Valkyria knows, may be **her**. The same Penitent said ***"This forest belongs to the Dark Lords."*** See [[Session 17 Recap — The Right Song]].
 
+## Session 18 — A Family Resemblance (December 23, 2026)
+
+In the [[White Forest]] the party killed **[[Santa Claws]]**, a horned, winged thing imprisoned by witches. Looking over the body, [[Drolta Amara Tzuentes|Drolta]], who was under the shrine in Session 16, saw **some of Asmodeus's features** in it. [[Aren Greycloak|Aren]]'s Religion made the comparison: the being in the fire was **a very high Dark Lord**, and this was **a much lower one.** The lesser one's thoughts were of an imprisoned **"her"** whose ***"presence is growing."*** If that is the same "she" as in the [[Penitent's Journal]], then Asmodeus's cult and the forest's demons want the same prisoner freed. *(Not established.)* See [[Session 18 Recap — Speak What Was]].
+
 ## Related
 
 - [[Darklords]] — the fallen angels he belongs to
+- [[Santa Claws]] — a lesser Dark Lord who resembles him
 - [[Penitents of the Morning Star]] · [[Ostrel]] — his cult and his servant
 - [[Valkyria]] — who knew him before the rebellion
 - [[Asha Nyvani Korré]] — the one he was watching
