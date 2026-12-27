@@ -39,19 +39,32 @@ is reluctant to let it flow uncontrolled.
 
 - **Last Word** — Úlfr's greataxe, named for "the argument that ends all arguments."
   He has never explained the name.
+- **[[Leith Chantos's Legacy]]** — the sentient +1 greataxe he claimed in Leith's
+  forge (Session 6); it communicates through emotion and is sworn to protect the
+  family of its bearer. He has carried it into battle since the bandit ambush of
+  Session 8.
 - **Quarterstaff / [[Nithing Pole]]** — a carved wooden staff he is transforming into
   a níðstöng, carving runes and kennings into it each night; intended to become his
   bardic spellcasting focus.
 - **A worn notebook of verse** — filled with poetry, which he has learned to channel
-  into a supernatural ability to undermine his enemies.
-- **[[Leith Chantos's Legacy]]** — the sentient +1 greataxe he claimed in Leith's
-  forge (Session 6); it communicates through emotion and is sworn to protect the
-  family of its bearer. Úlfr still wields Last Word until he trusts the new blade.
+  into a supernatural ability to undermine his enemies. The calligrapher [[Marka]]
+  read it in Session 11 and called its words *"particularly powerful."* In Session 18
+  he told the party that **the verses are not his**: they were written by his adopted
+  brother, *"probably the person I hated the most in this world,"* and he stole the
+  notebook.
+- **[[Bear Cloak]]** — made in [[Pentamarone]] from the hide of the bear the party
+  fought at the [[Lost Library of Leith Chantos]], with the head left on his shoulder.
+  Advantage on Intimidation.
+- **[[Clockwork Amulet]]** — claimed from the party's inventory in Session 10. It lets
+  him treat an attack roll as a 10 instead of rolling.
+- **Chain Shirt +1** — made to his size in [[Hillford]] (Session 15).
+- **A horn and hand drums** — the drums came out for [[Valkyria]]'s performance in
+  [[Wickthorn]]; the horn is what he plays the [[Ward Stones|ward stones]]' music on.
 
 ## Story So Far
 
 - **[[Session 0]]-era:** Met [[Asha Nyvani Korré|Asha]] on the road and was recognized
-  by [[Harlan "Red" Reed|Red]]; traveled with the group toward
+  by [[Harlan “Red” Reed|Red]]; traveled with the group toward
   [[The Academy of Arcane Arts|the Academy]].
 - **[[Session 3 Recap — The Academy|Session 3]]:** Woke in the night shouting a name he
   refused to explain, visibly shaken.
@@ -62,6 +75,50 @@ is reluctant to let it flow uncontrolled.
   [[Leith Chantos's Legacy]]; reached Level 3.
 - **[[Session 7 Recap — The Whispering One|Session 7]]:** Acting as skald, **named
   [[Leif Kalanchoe|Leif]]'s patron [[The Whispering One]]** at the beach-house dinner.
+- **[[Session 8 Recap — Into the Witch's Tower|Session 8]]:** Reintroduced himself to
+  the party: his strength and his verse are *"a single fire that can either burn or
+  warm."* First swung [[Leith Chantos's Legacy]] in a fight, and helped the party
+  break into [[Morgana's Tower]] in [[Freedale]].
+- **[[Session 9 Recap — What the Witch Left Behind|Session 9]]:** Guessed the tower
+  guardian's password from [[Morgana]]'s journal: **[[Yssa]]** (never tested). Disarmed
+  the fire trap by scratching a glyph off its statue. Was paralyzed by a ghast in the
+  basement.
+- **[[Session 10 Recap — What the Chalice Gives|Session 10]]:** In [[Pentamarone]],
+  ordered the [[Bear Cloak]], claimed the [[Clockwork Amulet]], and collected sailors'
+  rumors about the Empire. Drank from the [[Golden Chalice]], conjured a horse, punched
+  it, and it exploded.
+- **[[Session 11 Recap — The Fine Print|Session 11]]:** His read of [[Madame Verre]]
+  persuaded the party to deal with her, and he had food and lodging written into the
+  [[WitchCrafters]]' contract. Grappled [[Aleister the Invoker]], then spent his last
+  spell slot bringing [[Drolta Amara Tzuentes|Drolta]] back from death saves.
+- **[[Session 12 Recap — Something from Nothing|Session 12]]:** Talked his way in to
+  see Madame Verre with news of Aleister, and worked [[Schmietta]]'s forge for the
+  chalice research.
+- **[[Session 13 Recap — Homecoming|Session 13]]:** Sat through a service at the
+  [[Temple of Nephthys]] disguised as a little old lady named Gertrude, and found the
+  hidden vault door. Debuted **Battle Cry**: a verse chanted as he rages that gives
+  each ally a d6 of extra damage. Was charmed by [[Lady Nectaria]], whose fangs
+  couldn't get through his Goliath hide.
+- **[[Session 14 Recap — Invitation Only (Shillelagh her down)|Session 14]]:** Broke
+  the charm, landed a critical hit for 29 on a vampire spawn, and was then commanded
+  by Nectaria to run. *"A story worthy of an epic. I'll write it down, so that at least
+  somebody can remember this story."*
+- **[[Session 15 Recap — Gone Fishing|Session 15]]:** Got his Chain Shirt +1 in
+  [[Hillford]] and dove into the fishing pond after [[Leif Kalanchoe|Leif]]. In burning
+  [[Wickthorn]] he carried two children out of a house. Found the hidden door at
+  [[Valkyria]]'s shrine and killed the cult's imp.
+- **[[Session 16 Recap — We Are the Key|Session 16]]:** Spoke for the party to the Dark
+  Lord [[Asmodeus]], with words [[Asha Nyvani Korré|Asha]]'s divination handed him:
+  *"The way to the door is open... and we are the key."* Talked the party into
+  declining Wickthorn's supplies, which earned Valkyria's advice that music has power
+  in the [[White Forest]]. Reached Level 6.
+- **[[Session 17 Recap — The Right Song|Session 17]]:** Felled a petrified tree in one
+  swing, showing the curse's vines inside it, and took a phase spider's head off.
+- **[[Session 18 Recap — Speak What Was|Session 18]]:** Worked out that the carvings
+  around the [[Ward Stones|ward stones]] are written music, and played two fragments
+  of the song on his horn. In [[The Winter Cabin]] he told the party whose verses are
+  in his notebook. Against [[Santa Claws]] he shrugged off a fear spell with **Guarded
+  Mind** and wounded the fleeing demon with a curse-verse.
 
 ## First Appeared
 
